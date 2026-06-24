@@ -1,3 +1,23 @@
+License Coverage
+
+This repository and the following files are released under the Creative Commons Zero v1.0 Universal license (CC0 1.0), unless otherwise stated:
+
+HPU-27-001_asset_register_and_nameplate_data.xlsx
+HPU-27-002_pm_work_orders_and_service_history.csv
+HPU-27-003_pressure_flow_temperature_log.csv
+HPU-27-004_filter_accumulator_oil_analysis.csv
+HPU-27-005_alignment_runout_and_softfoot_readings.csv
+HPU-27-006_leak_inspection_and_lubrication_notes.docx
+HPU-27-007_parts_torque_and_hose_schedule.xlsx
+HPU-27-008_internal_maintenance_limits_reference.pdf
+HPU-27-009_permit_loto_and_commissioning_records.csv
+
+All files listed above are original, self-generated project reference files created for the HPU-27 mechanical engineering technician record-reconciliation task. They do not reproduce third-party vendor manuals, proprietary OEM documentation, copyrighted maintenance manuals, or externally sourced tables.
+
+The file HPU-27-008_internal_maintenance_limits_reference.pdf is an original, self-generated internal maintenance-limit reference created for this task.
+
+These files may be copied, modified, distributed, and reused without additional permission, subject to the terms of CC0 1.0 Universal.
+
 Creative Commons Legal Code
 
 CC0 1.0 Universal
