@@ -1,0 +1,42 @@
+record_id,hpu_tag,pump_tag,motor_tag,component,inspection_date,measurement_type,item_description,unit,value,tool_id,source_note
+AL-001,HPU-27A,P-2701A,M-2701A,pump-motor coupling,2026-06-04,alignment,coupling horizontal offset,mm,0.08,Laser-Blue-4,after motor reposition
+AL-002,HPU-27A,P-2701A,M-2701A,pump-motor coupling,2026-06-07,alignment,coupling horizontal offset,mm,0.18,Laser-Blue-4,hot repeat after high temperature alarm
+AL-003,HPU-27A,P-2701A,M-2701A,pump-motor coupling,2026-06-07,alignment,coupling vertical offset,mm,0.07,Laser-Blue-4,hot repeat
+AL-004,HPU-27A,P-2701A,M-2701A,pump-motor coupling,2026-06-07,alignment,coupling angularity,deg,0.16,Laser-Blue-4,hot repeat
+AL-005,HPU-27A,P-2701A,M-2701A,pump shaft,2026-06-07,runout,pump shaft runout at coupling,mm,0.09,DTI-27-02,coupling hub removed
+AL-006,HPU-27A,P-2701A,M-2701A,motor foot,2026-06-07,soft-foot,motor foot front left,mm,0.06,feeler set,before shim adjustment
+AL-007,HPU-27A,P-2701A,M-2701A,motor foot,2026-06-07,soft-foot,motor foot rear right,mm,0.02,feeler set,before shim adjustment
+AL-008,HPU-27A,P-2701A,M-2701A,pump-motor coupling,2026-06-08,alignment,coupling horizontal offset,mm,0.10,Laser-Blue-4,commissioning check
+AL-009,HPU-27A,P-2701A,M-2701A,pump shaft,2026-06-08,runout,pump shaft runout at coupling,mm,0.06,DTI-27-02,commissioning check
+ALTR-001,HPU-27A,P-2701A,M-2701A,pump-motor coupling,2026-05-20,alignment,coupling horizontal offset,mm,0.05,Laser-Blue-4,routine rotating alignment route
+ALTR-002,HPU-27A,P-2701B,M-2701B,pump-motor coupling,2026-05-21,alignment,coupling horizontal offset,mm,0.07,Laser-Blue-4,routine rotating alignment route
+ALTR-003,HPU-27A,P-2701A,M-2701A,pump-motor coupling,2026-05-22,alignment,coupling horizontal offset,mm,0.08,Laser-Blue-4,routine rotating alignment route
+ALTR-004,HPU-27A,P-2701B,M-2701B,pump-motor coupling,2026-05-23,alignment,coupling horizontal offset,mm,0.10,Laser-Blue-4,routine rotating alignment route
+ALTR-005,HPU-27A,P-2701A,M-2701A,pump-motor coupling,2026-05-24,alignment,coupling horizontal offset,mm,0.11,Laser-Blue-4,routine rotating alignment route
+ALTR-006,HPU-27A,P-2701B,M-2701B,pump-motor coupling,2026-05-25,alignment,coupling horizontal offset,mm,0.05,Laser-Blue-4,routine rotating alignment route
+ALTR-007,HPU-27A,P-2701A,M-2701A,pump-motor coupling,2026-05-26,alignment,coupling horizontal offset,mm,0.07,Laser-Blue-4,routine rotating alignment route
+ALTR-008,HPU-27A,P-2701B,M-2701B,pump-motor coupling,2026-05-27,alignment,coupling horizontal offset,mm,0.08,Laser-Blue-4,routine rotating alignment route
+ALTR-009,HPU-27A,P-2701A,M-2701A,pump-motor coupling,2026-05-28,alignment,coupling horizontal offset,mm,0.10,Laser-Blue-4,routine rotating alignment route
+ALTR-010,HPU-27A,P-2701B,M-2701B,pump-motor coupling,2026-05-29,alignment,coupling horizontal offset,mm,0.11,Laser-Blue-4,routine rotating alignment route
+ALTR-011,HPU-27A,P-2701A,M-2701A,pump-motor coupling,2026-05-30,alignment,coupling horizontal offset,mm,0.05,Laser-Blue-4,routine rotating alignment route
+ALTR-012,HPU-27A,P-2701B,M-2701B,pump-motor coupling,2026-05-31,alignment,coupling horizontal offset,mm,0.07,Laser-Blue-4,routine rotating alignment route
+ALTR-013,HPU-27A,P-2701A,M-2701A,pump-motor coupling,2026-06-01,alignment,coupling horizontal offset,mm,0.08,Laser-Blue-4,routine rotating alignment route
+ALTR-014,HPU-27A,P-2701B,M-2701B,pump-motor coupling,2026-06-02,alignment,coupling horizontal offset,mm,0.10,Laser-Blue-4,routine rotating alignment route
+ALTR-015,HPU-27A,P-2701A,M-2701A,pump-motor coupling,2026-06-03,alignment,coupling horizontal offset,mm,0.11,Laser-Blue-4,routine rotating alignment route
+ALTR-016,HPU-27A,P-2701B,M-2701B,pump-motor coupling,2026-06-04,alignment,coupling horizontal offset,mm,0.05,Laser-Blue-4,routine rotating alignment route
+ALTR-017,HPU-27A,P-2701A,M-2701A,pump-motor coupling,2026-05-20,alignment,coupling horizontal offset,mm,0.07,Laser-Blue-4,routine rotating alignment route
+ALTR-018,HPU-27A,P-2701B,M-2701B,pump-motor coupling,2026-05-21,alignment,coupling horizontal offset,mm,0.08,Laser-Blue-4,routine rotating alignment route
+ALTR-019,HPU-27A,P-2701A,M-2701A,pump-motor coupling,2026-05-22,alignment,coupling horizontal offset,mm,0.10,Laser-Blue-4,routine rotating alignment route
+ALTR-020,HPU-27A,P-2701B,M-2701B,pump-motor coupling,2026-05-23,alignment,coupling horizontal offset,mm,0.11,Laser-Blue-4,routine rotating alignment route
+ALTR-021,HPU-27A,P-2701A,M-2701A,pump-motor coupling,2026-05-24,alignment,coupling horizontal offset,mm,0.05,Laser-Blue-4,routine rotating alignment route
+ALTR-022,HPU-27A,P-2701B,M-2701B,pump-motor coupling,2026-05-25,alignment,coupling horizontal offset,mm,0.07,Laser-Blue-4,routine rotating alignment route
+ALTR-023,HPU-27A,P-2701A,M-2701A,pump-motor coupling,2026-05-26,alignment,coupling horizontal offset,mm,0.08,Laser-Blue-4,routine rotating alignment route
+ALTR-024,HPU-27A,P-2701B,M-2701B,pump-motor coupling,2026-05-27,alignment,coupling horizontal offset,mm,0.10,Laser-Blue-4,routine rotating alignment route
+ALTR-025,HPU-27A,P-2701A,M-2701A,pump-motor coupling,2026-05-28,alignment,coupling horizontal offset,mm,0.11,Laser-Blue-4,routine rotating alignment route
+ALTR-026,HPU-27A,P-2701B,M-2701B,pump-motor coupling,2026-05-29,alignment,coupling horizontal offset,mm,0.05,Laser-Blue-4,routine rotating alignment route
+ALTR-027,HPU-27A,P-2701A,M-2701A,pump-motor coupling,2026-05-30,alignment,coupling horizontal offset,mm,0.07,Laser-Blue-4,routine rotating alignment route
+ALTR-028,HPU-27A,P-2701B,M-2701B,pump-motor coupling,2026-05-31,alignment,coupling horizontal offset,mm,0.08,Laser-Blue-4,routine rotating alignment route
+ALTR-029,HPU-27A,P-2701A,M-2701A,pump-motor coupling,2026-06-01,alignment,coupling horizontal offset,mm,0.10,Laser-Blue-4,routine rotating alignment route
+ALTR-030,HPU-27A,P-2701B,M-2701B,pump-motor coupling,2026-06-02,alignment,coupling horizontal offset,mm,0.11,Laser-Blue-4,routine rotating alignment route
+ALTR-031,HPU-27A,P-2701A,M-2701A,pump-motor coupling,2026-06-03,alignment,coupling horizontal offset,mm,0.05,Laser-Blue-4,routine rotating alignment route
+ALTR-032,HPU-27A,P-2701B,M-2701B,pump-motor coupling,2026-06-04,alignment,coupling horizontal offset,mm,0.07,Laser-Blue-4,routine rotating alignment route

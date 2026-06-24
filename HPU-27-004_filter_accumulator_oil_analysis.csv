@@ -1,0 +1,49 @@
+record_id,hpu_tag,pump_tag,component,inspection_date,measurement_type,item_description,unit,value,source_note,laboratory_or_tool
+FA-001,HPU-27A,P-2701A,pressure filter,2026-06-04,reading,pressure filter differential pressure,bar,1.65,post filter service,local gauge
+FA-002,HPU-27A,P-2701A,pressure filter,2026-06-07,reading,pressure filter differential pressure,bar,2.85,alarm period reading,local gauge
+FA-003,HPU-27A,P-2701A,return filter,2026-06-07,reading,return filter differential pressure,bar,1.10,return filter stable,local gauge
+FA-004,HPU-27A,P-2701A,accumulator,2026-06-04,precharge,accumulator precharge,bar,94.0,cold nitrogen check,charging kit
+FA-005,HPU-27A,P-2701A,accumulator,2026-06-07,precharge,accumulator precharge,bar,82.0,hot check before leak test,charging kit
+FA-006,HPU-27A,P-2701A,accumulator,2026-06-08,precharge,accumulator precharge,bar,91.0,recheck after cooling,charging kit
+OA-2706-01,HPU-27A,P-2701A,hydraulic oil,2026-06-04,oil analysis,viscosity at 40C,cSt,46.8,baseline after oil change,LabLine North
+OA-2706-02,HPU-27A,P-2701A,hydraulic oil,2026-06-07,oil analysis,viscosity at 40C,cSt,43.1,hot alarm sample,LabLine North
+OA-2706-03,HPU-27A,P-2701A,hydraulic oil,2026-06-07,oil analysis,water content,ppm,820,hot alarm sample,LabLine North
+OA-2706-04,HPU-27A,P-2701A,hydraulic oil,2026-06-07,oil analysis,ISO cleanliness code,code,22/20/17,hot alarm sample,LabLine North
+OA-2706-05,HPU-27A,P-2701A,hydraulic oil,2026-06-07,oil analysis,iron,ppm,71,hot alarm sample,LabLine North
+OA-2706-04-DUP,HPU-27A,P-2701A,hydraulic oil,2026-06-07,oil analysis,ISO cleanliness code,code,22/20/17,repeat upload from lab export,LabLine North
+FTR-001,HPU-27A,P-2701A,pressure filter,2026-05-28 08:00,trend,pressure filter differential pressure,bar,1.05,differential gauge round log,local gauge
+FTR-002,HPU-27A,P-2701A,pressure filter,2026-05-28 20:00,trend,pressure filter differential pressure,bar,1.09,differential gauge round log,local gauge
+FTR-003,HPU-27A,P-2701A,pressure filter,2026-05-29 08:00,trend,pressure filter differential pressure,bar,1.14,differential gauge round log,local gauge
+FTR-004,HPU-27A,P-2701A,pressure filter,2026-05-29 20:00,trend,pressure filter differential pressure,bar,1.19,differential gauge round log,local gauge
+FTR-005,HPU-27A,P-2701A,pressure filter,2026-05-30 08:00,trend,pressure filter differential pressure,bar,1.23,differential gauge round log,local gauge
+FTR-006,HPU-27A,P-2701A,pressure filter,2026-05-30 20:00,trend,pressure filter differential pressure,bar,1.27,differential gauge round log,local gauge
+FTR-007,HPU-27A,P-2701A,pressure filter,2026-05-31 08:00,trend,pressure filter differential pressure,bar,1.32,differential gauge round log,local gauge
+FTR-008,HPU-27A,P-2701A,pressure filter,2026-05-31 20:00,trend,pressure filter differential pressure,bar,1.36,differential gauge round log,local gauge
+FTR-009,HPU-27A,P-2701A,pressure filter,2026-06-01 08:00,trend,pressure filter differential pressure,bar,1.41,differential gauge round log,local gauge
+FTR-010,HPU-27A,P-2701A,pressure filter,2026-06-01 20:00,trend,pressure filter differential pressure,bar,1.46,differential gauge round log,local gauge
+FTR-011,HPU-27A,P-2701A,pressure filter,2026-06-02 08:00,trend,pressure filter differential pressure,bar,1.50,differential gauge round log,local gauge
+FTR-012,HPU-27A,P-2701A,pressure filter,2026-06-02 20:00,trend,pressure filter differential pressure,bar,1.54,differential gauge round log,local gauge
+FTR-013,HPU-27A,P-2701A,pressure filter,2026-06-03 08:00,trend,pressure filter differential pressure,bar,1.59,differential gauge round log,local gauge
+FTR-014,HPU-27A,P-2701A,pressure filter,2026-06-03 20:00,trend,pressure filter differential pressure,bar,1.64,differential gauge round log,local gauge
+FTR-015,HPU-27A,P-2701A,pressure filter,2026-06-04 08:00,trend,pressure filter differential pressure,bar,1.68,differential gauge round log,local gauge
+FTR-016,HPU-27A,P-2701A,pressure filter,2026-06-04 20:00,trend,pressure filter differential pressure,bar,1.73,differential gauge round log,local gauge
+FTR-017,HPU-27A,P-2701A,pressure filter,2026-06-05 08:00,trend,pressure filter differential pressure,bar,1.77,differential gauge round log,local gauge
+FTR-018,HPU-27A,P-2701A,pressure filter,2026-06-05 20:00,trend,pressure filter differential pressure,bar,1.81,differential gauge round log,local gauge
+FTR-019,HPU-27A,P-2701A,pressure filter,2026-06-06 08:00,trend,pressure filter differential pressure,bar,1.86,differential gauge round log,local gauge
+FTR-020,HPU-27A,P-2701A,pressure filter,2026-06-06 20:00,trend,pressure filter differential pressure,bar,1.91,differential gauge round log,local gauge
+FTR-021,HPU-27A,P-2701A,pressure filter,2026-06-07 08:00,trend,pressure filter differential pressure,bar,1.95,differential gauge round log,local gauge
+FTR-022,HPU-27A,P-2701A,pressure filter,2026-06-07 20:00,trend,pressure filter differential pressure,bar,2.00,differential gauge round log,local gauge
+FTR-023,HPU-27A,P-2701A,pressure filter,2026-06-08 08:00,trend,pressure filter differential pressure,bar,2.04,differential gauge round log,local gauge
+FTR-024,HPU-27A,P-2701A,pressure filter,2026-06-08 20:00,trend,pressure filter differential pressure,bar,2.08,differential gauge round log,local gauge
+FTR-025,HPU-27A,P-2701A,pressure filter,2026-06-09 08:00,trend,pressure filter differential pressure,bar,2.13,differential gauge round log,local gauge
+FTR-026,HPU-27A,P-2701A,pressure filter,2026-06-09 20:00,trend,pressure filter differential pressure,bar,2.46,differential gauge round log,local gauge
+FTR-027,HPU-27A,P-2701A,pressure filter,2026-06-10 08:00,trend,pressure filter differential pressure,bar,2.50,differential gauge round log,local gauge
+FTR-028,HPU-27A,P-2701A,pressure filter,2026-06-10 20:00,trend,pressure filter differential pressure,bar,2.54,differential gauge round log,local gauge
+FTR-029,HPU-27A,P-2701A,pressure filter,2026-06-11 08:00,trend,pressure filter differential pressure,bar,2.59,differential gauge round log,local gauge
+FTR-030,HPU-27A,P-2701A,pressure filter,2026-06-11 20:00,trend,pressure filter differential pressure,bar,2.63,differential gauge round log,local gauge
+FTR-031,HPU-27A,P-2701A,pressure filter,2026-06-12 08:00,trend,pressure filter differential pressure,bar,2.68,differential gauge round log,local gauge
+FTR-032,HPU-27A,P-2701A,pressure filter,2026-06-12 20:00,trend,pressure filter differential pressure,bar,2.73,differential gauge round log,local gauge
+FTR-033,HPU-27A,P-2701A,pressure filter,2026-06-13 08:00,trend,pressure filter differential pressure,bar,2.77,differential gauge round log,local gauge
+FTR-034,HPU-27A,P-2701A,pressure filter,2026-06-13 20:00,trend,pressure filter differential pressure,bar,2.82,differential gauge round log,local gauge
+FTR-035,HPU-27A,P-2701A,pressure filter,2026-06-14 08:00,trend,pressure filter differential pressure,bar,2.86,differential gauge round log,local gauge
+FTR-036,HPU-27A,P-2701A,pressure filter,2026-06-14 20:00,trend,pressure filter differential pressure,bar,2.91,differential gauge round log,local gauge

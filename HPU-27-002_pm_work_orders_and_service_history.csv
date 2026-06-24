@@ -1,0 +1,316 @@
+record_id,work_order,hpu_tag,pump_tag,motor_tag,component,inspection_date,shift,measurement_type,item_description,unit,value,technician,source_note
+PM-2701,WO-77210,HPU-27A,P-2701A,M-2701A,reservoir,2026-06-04,day,field measurement,reservoir measured working volume,L,520.0,R. Patel,volume measured after tank clean
+PM-2702,WO-77210,HPU-27A,P-2701A,M-2701A,hydraulic oil,2026-06-04,day,service entry,hydraulic oil grade,text,ISO VG 46 AW,R. Patel,oil changed after sample alert
+PM-2703,WO-77210,HPU-27A,P-2701A,M-2701A,hydraulic oil,2026-06-04,day,service entry,oil charge volume,L,,R. Patel,quantity not entered at service closeout
+PM-2704,WO-77210,HPU-27A,P-2701A,M-2701A,pressure filter,2026-06-04,day,service entry,pressure filter element,text,HF27-010-B06,R. Patel,installed new element
+PM-2705,WO-77210,HPU-27A,P-2701A,M-2701A,return filter,2026-06-04,day,service entry,return filter element,text,RF27-020-R25,R. Patel,existing part retained
+PM-2706,WO-77210,HPU-27A,P-2701A,M-2701A,pressure control,2026-06-04,day,calibration,relief valve setting,bar,205.0,R. Patel,calibrated on bench tag CAL-2706
+PM-2707,WO-77210,HPU-27A,P-2701A,M-2701A,accumulator,2026-06-04,day,precharge,accumulator precharge,bar,94.0,R. Patel,nitrogen charge checked cold
+PM-2708,WO-77210,HPU-27A,P-2701A,M-2701A,filter,2026-06-04,day,reading,pressure filter differential pressure,bar,1.8,R. Patel,post-change warm reading
+PM-2709,WO-77210,HPU-27A,P-2701A,M-2701A,motor,2026-06-04,day,reading,motor current,A,52.0,R. Patel,loaded stroke repeat
+PM-2710,WO-77210,HPU-27A,P-2701A,M-2701A,pump,2026-06-04,day,reading,pump flow,L/min,39.5,R. Patel,flow test loop installed
+PM-2711,WO-77211,HPU-27A,P-2701A,M-2701A,seal kit,2026-06-05,night,parts check,pump seal kit part number,text,,M. Doyle,box label was oil stained
+PM-2712,WO-77211,HPU-27A,P-2701A,M-2701A,guard,2026-06-05,night,checklist,coupling guard fitted,text,yes,M. Doyle,non-numeric checklist field
+PM-2713,WO-77212,HPU-27A,P-2701A,M-2701A,hose,2026-06-06,day,parts check,pressure hose assembly length,mm,1320,J. Stein,replacement hose at press bay
+PM-2714,WO-77212,HPU-27A,P-2701A,M-2701A,hose,2026-06-06,day,parts check,return hose assembly length,mm,1180,J. Stein,replacement hose at tank return
+PM-2715,WO-77212,HPU-27A,P-2701A,M-2701A,leak,2026-06-06,day,observation,wetness at return manifold,text,observed,J. Stein,descriptive observation
+PMTR-001-PRES,WO-77300,HPU-27A,P-2701A,M-2701A,pressure control,2026-05-15 08:00,auto,reading,system pressure,bar,176.00,Shift log,routine PM trend row
+PMTR-001-FLOW,WO-77300,HPU-27A,P-2701A,M-2701A,pump,2026-05-15 08:00,auto,reading,pump flow,L/min,41.50,Shift log,routine PM trend row
+PMTR-001-TEMP,WO-77300,HPU-27A,P-2701A,M-2701A,reservoir,2026-05-15 08:00,auto,reading,oil temperature,degC,52.00,Shift log,routine PM trend row
+PMTR-001-FDP,WO-77300,HPU-27A,P-2701A,M-2701A,pressure filter,2026-05-15 08:00,auto,reading,pressure filter differential pressure,bar,1.05,Shift log,routine PM trend row
+PMTR-001-MOT,WO-77300,HPU-27A,P-2701A,M-2701A,motor,2026-05-15 08:00,auto,reading,motor current,A,49.50,Shift log,routine PM trend row
+PMTR-002-PRES,WO-77301,HPU-27A,P-2701A,M-2701A,pressure control,2026-05-15 20:00,auto,reading,system pressure,bar,176.60,Shift log,routine PM trend row
+PMTR-002-FLOW,WO-77301,HPU-27A,P-2701A,M-2701A,pump,2026-05-15 20:00,auto,reading,pump flow,L/min,41.60,Shift log,routine PM trend row
+PMTR-002-TEMP,WO-77301,HPU-27A,P-2701A,M-2701A,reservoir,2026-05-15 20:00,auto,reading,oil temperature,degC,52.18,Shift log,routine PM trend row
+PMTR-002-FDP,WO-77301,HPU-27A,P-2701A,M-2701A,pressure filter,2026-05-15 20:00,auto,reading,pressure filter differential pressure,bar,1.07,Shift log,routine PM trend row
+PMTR-002-MOT,WO-77301,HPU-27A,P-2701A,M-2701A,motor,2026-05-15 20:00,auto,reading,motor current,A,49.58,Shift log,routine PM trend row
+PMTR-003-PRES,WO-77302,HPU-27A,P-2701A,M-2701A,pressure control,2026-05-16 08:00,auto,reading,system pressure,bar,177.17,Shift log,routine PM trend row
+PMTR-003-FLOW,WO-77302,HPU-27A,P-2701A,M-2701A,pump,2026-05-16 08:00,auto,reading,pump flow,L/min,41.69,Shift log,routine PM trend row
+PMTR-003-TEMP,WO-77302,HPU-27A,P-2701A,M-2701A,reservoir,2026-05-16 08:00,auto,reading,oil temperature,degC,52.36,Shift log,routine PM trend row
+PMTR-003-FDP,WO-77302,HPU-27A,P-2701A,M-2701A,pressure filter,2026-05-16 08:00,auto,reading,pressure filter differential pressure,bar,1.09,Shift log,routine PM trend row
+PMTR-003-MOT,WO-77302,HPU-27A,P-2701A,M-2701A,motor,2026-05-16 08:00,auto,reading,motor current,A,49.66,Shift log,routine PM trend row
+PMTR-004-PRES,WO-77303,HPU-27A,P-2701A,M-2701A,pressure control,2026-05-16 20:00,auto,reading,system pressure,bar,177.69,Shift log,routine PM trend row
+PMTR-004-FLOW,WO-77303,HPU-27A,P-2701A,M-2701A,pump,2026-05-16 20:00,auto,reading,pump flow,L/min,41.75,Shift log,routine PM trend row
+PMTR-004-TEMP,WO-77303,HPU-27A,P-2701A,M-2701A,reservoir,2026-05-16 20:00,auto,reading,oil temperature,degC,52.54,Shift log,routine PM trend row
+PMTR-004-FDP,WO-77303,HPU-27A,P-2701A,M-2701A,pressure filter,2026-05-16 20:00,auto,reading,pressure filter differential pressure,bar,1.11,Shift log,routine PM trend row
+PMTR-004-MOT,WO-77303,HPU-27A,P-2701A,M-2701A,motor,2026-05-16 20:00,auto,reading,motor current,A,49.74,Shift log,routine PM trend row
+PMTR-005-PRES,WO-77304,HPU-27A,P-2701A,M-2701A,pressure control,2026-05-17 08:00,auto,reading,system pressure,bar,178.15,Shift log,routine PM trend row
+PMTR-005-FLOW,WO-77304,HPU-27A,P-2701A,M-2701A,pump,2026-05-17 08:00,auto,reading,pump flow,L/min,41.77,Shift log,routine PM trend row
+PMTR-005-TEMP,WO-77304,HPU-27A,P-2701A,M-2701A,reservoir,2026-05-17 08:00,auto,reading,oil temperature,degC,52.72,Shift log,routine PM trend row
+PMTR-005-FDP,WO-77304,HPU-27A,P-2701A,M-2701A,pressure filter,2026-05-17 08:00,auto,reading,pressure filter differential pressure,bar,1.13,Shift log,routine PM trend row
+PMTR-005-MOT,WO-77304,HPU-27A,P-2701A,M-2701A,motor,2026-05-17 08:00,auto,reading,motor current,A,49.82,Shift log,routine PM trend row
+PMTR-006-PRES,WO-77305,HPU-27A,P-2701A,M-2701A,pressure control,2026-05-17 20:00,auto,reading,system pressure,bar,178.52,Shift log,routine PM trend row
+PMTR-006-FLOW,WO-77305,HPU-27A,P-2701A,M-2701A,pump,2026-05-17 20:00,auto,reading,pump flow,L/min,41.75,Shift log,routine PM trend row
+PMTR-006-TEMP,WO-77305,HPU-27A,P-2701A,M-2701A,reservoir,2026-05-17 20:00,auto,reading,oil temperature,degC,52.90,Shift log,routine PM trend row
+PMTR-006-FDP,WO-77305,HPU-27A,P-2701A,M-2701A,pressure filter,2026-05-17 20:00,auto,reading,pressure filter differential pressure,bar,1.15,Shift log,routine PM trend row
+PMTR-006-MOT,WO-77305,HPU-27A,P-2701A,M-2701A,motor,2026-05-17 20:00,auto,reading,motor current,A,49.90,Shift log,routine PM trend row
+PMTR-007-PRES,WO-77306,HPU-27A,P-2701A,M-2701A,pressure control,2026-05-18 08:00,auto,reading,system pressure,bar,178.80,Shift log,routine PM trend row
+PMTR-007-FLOW,WO-77306,HPU-27A,P-2701A,M-2701A,pump,2026-05-18 08:00,auto,reading,pump flow,L/min,41.68,Shift log,routine PM trend row
+PMTR-007-TEMP,WO-77306,HPU-27A,P-2701A,M-2701A,reservoir,2026-05-18 08:00,auto,reading,oil temperature,degC,53.08,Shift log,routine PM trend row
+PMTR-007-FDP,WO-77306,HPU-27A,P-2701A,M-2701A,pressure filter,2026-05-18 08:00,auto,reading,pressure filter differential pressure,bar,1.17,Shift log,routine PM trend row
+PMTR-007-MOT,WO-77306,HPU-27A,P-2701A,M-2701A,motor,2026-05-18 08:00,auto,reading,motor current,A,49.98,Shift log,routine PM trend row
+PMTR-008-PRES,WO-77307,HPU-27A,P-2701A,M-2701A,pressure control,2026-05-18 20:00,auto,reading,system pressure,bar,178.96,Shift log,routine PM trend row
+PMTR-008-FLOW,WO-77307,HPU-27A,P-2701A,M-2701A,pump,2026-05-18 20:00,auto,reading,pump flow,L/min,41.58,Shift log,routine PM trend row
+PMTR-008-TEMP,WO-77307,HPU-27A,P-2701A,M-2701A,reservoir,2026-05-18 20:00,auto,reading,oil temperature,degC,53.26,Shift log,routine PM trend row
+PMTR-008-FDP,WO-77307,HPU-27A,P-2701A,M-2701A,pressure filter,2026-05-18 20:00,auto,reading,pressure filter differential pressure,bar,1.19,Shift log,routine PM trend row
+PMTR-008-MOT,WO-77307,HPU-27A,P-2701A,M-2701A,motor,2026-05-18 20:00,auto,reading,motor current,A,50.06,Shift log,routine PM trend row
+PMTR-009-PRES,WO-77308,HPU-27A,P-2701A,M-2701A,pressure control,2026-05-19 08:00,auto,reading,system pressure,bar,179.00,Shift log,routine PM trend row
+PMTR-009-FLOW,WO-77308,HPU-27A,P-2701A,M-2701A,pump,2026-05-19 08:00,auto,reading,pump flow,L/min,41.44,Shift log,routine PM trend row
+PMTR-009-TEMP,WO-77308,HPU-27A,P-2701A,M-2701A,reservoir,2026-05-19 08:00,auto,reading,oil temperature,degC,53.44,Shift log,routine PM trend row
+PMTR-009-FDP,WO-77308,HPU-27A,P-2701A,M-2701A,pressure filter,2026-05-19 08:00,auto,reading,pressure filter differential pressure,bar,1.21,Shift log,routine PM trend row
+PMTR-009-MOT,WO-77308,HPU-27A,P-2701A,M-2701A,motor,2026-05-19 08:00,auto,reading,motor current,A,50.14,Shift log,routine PM trend row
+PMTR-010-PRES,WO-77309,HPU-27A,P-2701A,M-2701A,pressure control,2026-05-19 20:00,auto,reading,system pressure,bar,178.92,Shift log,routine PM trend row
+PMTR-010-FLOW,WO-77309,HPU-27A,P-2701A,M-2701A,pump,2026-05-19 20:00,auto,reading,pump flow,L/min,41.29,Shift log,routine PM trend row
+PMTR-010-TEMP,WO-77309,HPU-27A,P-2701A,M-2701A,reservoir,2026-05-19 20:00,auto,reading,oil temperature,degC,53.62,Shift log,routine PM trend row
+PMTR-010-FDP,WO-77309,HPU-27A,P-2701A,M-2701A,pressure filter,2026-05-19 20:00,auto,reading,pressure filter differential pressure,bar,1.23,Shift log,routine PM trend row
+PMTR-010-MOT,WO-77309,HPU-27A,P-2701A,M-2701A,motor,2026-05-19 20:00,auto,reading,motor current,A,50.22,Shift log,routine PM trend row
+PMTR-011-PRES,WO-77310,HPU-27A,P-2701A,M-2701A,pressure control,2026-05-20 08:00,auto,reading,system pressure,bar,178.73,Shift log,routine PM trend row
+PMTR-011-FLOW,WO-77310,HPU-27A,P-2701A,M-2701A,pump,2026-05-20 08:00,auto,reading,pump flow,L/min,41.12,Shift log,routine PM trend row
+PMTR-011-TEMP,WO-77310,HPU-27A,P-2701A,M-2701A,reservoir,2026-05-20 08:00,auto,reading,oil temperature,degC,53.80,Shift log,routine PM trend row
+PMTR-011-FDP,WO-77310,HPU-27A,P-2701A,M-2701A,pressure filter,2026-05-20 08:00,auto,reading,pressure filter differential pressure,bar,1.25,Shift log,routine PM trend row
+PMTR-011-MOT,WO-77310,HPU-27A,P-2701A,M-2701A,motor,2026-05-20 08:00,auto,reading,motor current,A,50.30,Shift log,routine PM trend row
+PMTR-012-PRES,WO-77311,HPU-27A,P-2701A,M-2701A,pressure control,2026-05-20 20:00,auto,reading,system pressure,bar,178.43,Shift log,routine PM trend row
+PMTR-012-FLOW,WO-77311,HPU-27A,P-2701A,M-2701A,pump,2026-05-20 20:00,auto,reading,pump flow,L/min,40.97,Shift log,routine PM trend row
+PMTR-012-TEMP,WO-77311,HPU-27A,P-2701A,M-2701A,reservoir,2026-05-20 20:00,auto,reading,oil temperature,degC,53.98,Shift log,routine PM trend row
+PMTR-012-FDP,WO-77311,HPU-27A,P-2701A,M-2701A,pressure filter,2026-05-20 20:00,auto,reading,pressure filter differential pressure,bar,1.27,Shift log,routine PM trend row
+PMTR-012-MOT,WO-77311,HPU-27A,P-2701A,M-2701A,motor,2026-05-20 20:00,auto,reading,motor current,A,50.38,Shift log,routine PM trend row
+PMTR-013-PRES,WO-77312,HPU-27A,P-2701A,M-2701A,pressure control,2026-05-21 08:00,auto,reading,system pressure,bar,178.03,Shift log,routine PM trend row
+PMTR-013-FLOW,WO-77312,HPU-27A,P-2701A,M-2701A,pump,2026-05-21 08:00,auto,reading,pump flow,L/min,40.84,Shift log,routine PM trend row
+PMTR-013-TEMP,WO-77312,HPU-27A,P-2701A,M-2701A,reservoir,2026-05-21 08:00,auto,reading,oil temperature,degC,54.16,Shift log,routine PM trend row
+PMTR-013-FDP,WO-77312,HPU-27A,P-2701A,M-2701A,pressure filter,2026-05-21 08:00,auto,reading,pressure filter differential pressure,bar,1.29,Shift log,routine PM trend row
+PMTR-013-MOT,WO-77312,HPU-27A,P-2701A,M-2701A,motor,2026-05-21 08:00,auto,reading,motor current,A,50.46,Shift log,routine PM trend row
+PMTR-014-PRES,WO-77313,HPU-27A,P-2701A,M-2701A,pressure control,2026-05-21 20:00,auto,reading,system pressure,bar,177.55,Shift log,routine PM trend row
+PMTR-014-FLOW,WO-77313,HPU-27A,P-2701A,M-2701A,pump,2026-05-21 20:00,auto,reading,pump flow,L/min,40.74,Shift log,routine PM trend row
+PMTR-014-TEMP,WO-77313,HPU-27A,P-2701A,M-2701A,reservoir,2026-05-21 20:00,auto,reading,oil temperature,degC,54.34,Shift log,routine PM trend row
+PMTR-014-FDP,WO-77313,HPU-27A,P-2701A,M-2701A,pressure filter,2026-05-21 20:00,auto,reading,pressure filter differential pressure,bar,1.31,Shift log,routine PM trend row
+PMTR-014-MOT,WO-77313,HPU-27A,P-2701A,M-2701A,motor,2026-05-21 20:00,auto,reading,motor current,A,50.54,Shift log,routine PM trend row
+PMTR-015-PRES,WO-77314,HPU-27A,P-2701A,M-2701A,pressure control,2026-05-22 08:00,auto,reading,system pressure,bar,177.00,Shift log,routine PM trend row
+PMTR-015-FLOW,WO-77314,HPU-27A,P-2701A,M-2701A,pump,2026-05-22 08:00,auto,reading,pump flow,L/min,40.68,Shift log,routine PM trend row
+PMTR-015-TEMP,WO-77314,HPU-27A,P-2701A,M-2701A,reservoir,2026-05-22 08:00,auto,reading,oil temperature,degC,54.52,Shift log,routine PM trend row
+PMTR-015-FDP,WO-77314,HPU-27A,P-2701A,M-2701A,pressure filter,2026-05-22 08:00,auto,reading,pressure filter differential pressure,bar,1.33,Shift log,routine PM trend row
+PMTR-015-MOT,WO-77314,HPU-27A,P-2701A,M-2701A,motor,2026-05-22 08:00,auto,reading,motor current,A,50.62,Shift log,routine PM trend row
+PMTR-016-PRES,WO-77315,HPU-27A,P-2701A,M-2701A,pressure control,2026-05-22 20:00,auto,reading,system pressure,bar,176.42,Shift log,routine PM trend row
+PMTR-016-FLOW,WO-77315,HPU-27A,P-2701A,M-2701A,pump,2026-05-22 20:00,auto,reading,pump flow,L/min,40.67,Shift log,routine PM trend row
+PMTR-016-TEMP,WO-77315,HPU-27A,P-2701A,M-2701A,reservoir,2026-05-22 20:00,auto,reading,oil temperature,degC,54.70,Shift log,routine PM trend row
+PMTR-016-FDP,WO-77315,HPU-27A,P-2701A,M-2701A,pressure filter,2026-05-22 20:00,auto,reading,pressure filter differential pressure,bar,1.35,Shift log,routine PM trend row
+PMTR-016-MOT,WO-77315,HPU-27A,P-2701A,M-2701A,motor,2026-05-22 20:00,auto,reading,motor current,A,50.70,Shift log,routine PM trend row
+PMTR-017-PRES,WO-77316,HPU-27A,P-2701A,M-2701A,pressure control,2026-05-23 08:00,auto,reading,system pressure,bar,175.82,Shift log,routine PM trend row
+PMTR-017-FLOW,WO-77316,HPU-27A,P-2701A,M-2701A,pump,2026-05-23 08:00,auto,reading,pump flow,L/min,40.69,Shift log,routine PM trend row
+PMTR-017-TEMP,WO-77316,HPU-27A,P-2701A,M-2701A,reservoir,2026-05-23 08:00,auto,reading,oil temperature,degC,54.88,Shift log,routine PM trend row
+PMTR-017-FDP,WO-77316,HPU-27A,P-2701A,M-2701A,pressure filter,2026-05-23 08:00,auto,reading,pressure filter differential pressure,bar,1.37,Shift log,routine PM trend row
+PMTR-017-MOT,WO-77316,HPU-27A,P-2701A,M-2701A,motor,2026-05-23 08:00,auto,reading,motor current,A,50.78,Shift log,routine PM trend row
+PMTR-018-PRES,WO-77317,HPU-27A,P-2701A,M-2701A,pressure control,2026-05-23 20:00,auto,reading,system pressure,bar,175.23,Shift log,routine PM trend row
+PMTR-018-FLOW,WO-77317,HPU-27A,P-2701A,M-2701A,pump,2026-05-23 20:00,auto,reading,pump flow,L/min,40.76,Shift log,routine PM trend row
+PMTR-018-TEMP,WO-77317,HPU-27A,P-2701A,M-2701A,reservoir,2026-05-23 20:00,auto,reading,oil temperature,degC,55.06,Shift log,routine PM trend row
+PMTR-018-FDP,WO-77317,HPU-27A,P-2701A,M-2701A,pressure filter,2026-05-23 20:00,auto,reading,pressure filter differential pressure,bar,1.39,Shift log,routine PM trend row
+PMTR-018-MOT,WO-77317,HPU-27A,P-2701A,M-2701A,motor,2026-05-23 20:00,auto,reading,motor current,A,50.86,Shift log,routine PM trend row
+PMTR-019-PRES,WO-77318,HPU-27A,P-2701A,M-2701A,pressure control,2026-05-24 08:00,auto,reading,system pressure,bar,174.67,Shift log,routine PM trend row
+PMTR-019-FLOW,WO-77318,HPU-27A,P-2701A,M-2701A,pump,2026-05-24 08:00,auto,reading,pump flow,L/min,40.85,Shift log,routine PM trend row
+PMTR-019-TEMP,WO-77318,HPU-27A,P-2701A,M-2701A,reservoir,2026-05-24 08:00,auto,reading,oil temperature,degC,55.24,Shift log,routine PM trend row
+PMTR-019-FDP,WO-77318,HPU-27A,P-2701A,M-2701A,pressure filter,2026-05-24 08:00,auto,reading,pressure filter differential pressure,bar,1.41,Shift log,routine PM trend row
+PMTR-019-MOT,WO-77318,HPU-27A,P-2701A,M-2701A,motor,2026-05-24 08:00,auto,reading,motor current,A,50.94,Shift log,routine PM trend row
+PMTR-020-PRES,WO-77319,HPU-27A,P-2701A,M-2701A,pressure control,2026-05-24 20:00,auto,reading,system pressure,bar,174.16,Shift log,routine PM trend row
+PMTR-020-FLOW,WO-77319,HPU-27A,P-2701A,M-2701A,pump,2026-05-24 20:00,auto,reading,pump flow,L/min,40.95,Shift log,routine PM trend row
+PMTR-020-TEMP,WO-77319,HPU-27A,P-2701A,M-2701A,reservoir,2026-05-24 20:00,auto,reading,oil temperature,degC,55.42,Shift log,routine PM trend row
+PMTR-020-FDP,WO-77319,HPU-27A,P-2701A,M-2701A,pressure filter,2026-05-24 20:00,auto,reading,pressure filter differential pressure,bar,1.43,Shift log,routine PM trend row
+PMTR-020-MOT,WO-77319,HPU-27A,P-2701A,M-2701A,motor,2026-05-24 20:00,auto,reading,motor current,A,51.02,Shift log,routine PM trend row
+PMTR-021-PRES,WO-77320,HPU-27A,P-2701A,M-2701A,pressure control,2026-05-25 08:00,auto,reading,system pressure,bar,173.73,Shift log,routine PM trend row
+PMTR-021-FLOW,WO-77320,HPU-27A,P-2701A,M-2701A,pump,2026-05-25 08:00,auto,reading,pump flow,L/min,41.05,Shift log,routine PM trend row
+PMTR-021-TEMP,WO-77320,HPU-27A,P-2701A,M-2701A,reservoir,2026-05-25 08:00,auto,reading,oil temperature,degC,55.60,Shift log,routine PM trend row
+PMTR-021-FDP,WO-77320,HPU-27A,P-2701A,M-2701A,pressure filter,2026-05-25 08:00,auto,reading,pressure filter differential pressure,bar,1.45,Shift log,routine PM trend row
+PMTR-021-MOT,WO-77320,HPU-27A,P-2701A,M-2701A,motor,2026-05-25 08:00,auto,reading,motor current,A,51.10,Shift log,routine PM trend row
+PMTR-022-PRES,WO-77321,HPU-27A,P-2701A,M-2701A,pressure control,2026-05-25 20:00,auto,reading,system pressure,bar,173.39,Shift log,routine PM trend row
+PMTR-022-FLOW,WO-77321,HPU-27A,P-2701A,M-2701A,pump,2026-05-25 20:00,auto,reading,pump flow,L/min,41.13,Shift log,routine PM trend row
+PMTR-022-TEMP,WO-77321,HPU-27A,P-2701A,M-2701A,reservoir,2026-05-25 20:00,auto,reading,oil temperature,degC,55.78,Shift log,routine PM trend row
+PMTR-022-FDP,WO-77321,HPU-27A,P-2701A,M-2701A,pressure filter,2026-05-25 20:00,auto,reading,pressure filter differential pressure,bar,1.47,Shift log,routine PM trend row
+PMTR-022-MOT,WO-77321,HPU-27A,P-2701A,M-2701A,motor,2026-05-25 20:00,auto,reading,motor current,A,51.18,Shift log,routine PM trend row
+PMTR-023-PRES,WO-77322,HPU-27A,P-2701A,M-2701A,pressure control,2026-05-26 08:00,auto,reading,system pressure,bar,173.15,Shift log,routine PM trend row
+PMTR-023-FLOW,WO-77322,HPU-27A,P-2701A,M-2701A,pump,2026-05-26 08:00,auto,reading,pump flow,L/min,41.19,Shift log,routine PM trend row
+PMTR-023-TEMP,WO-77322,HPU-27A,P-2701A,M-2701A,reservoir,2026-05-26 08:00,auto,reading,oil temperature,degC,55.96,Shift log,routine PM trend row
+PMTR-023-FDP,WO-77322,HPU-27A,P-2701A,M-2701A,pressure filter,2026-05-26 08:00,auto,reading,pressure filter differential pressure,bar,1.49,Shift log,routine PM trend row
+PMTR-023-MOT,WO-77322,HPU-27A,P-2701A,M-2701A,motor,2026-05-26 08:00,auto,reading,motor current,A,51.26,Shift log,routine PM trend row
+PMTR-024-PRES,WO-77323,HPU-27A,P-2701A,M-2701A,pressure control,2026-05-26 20:00,auto,reading,system pressure,bar,173.02,Shift log,routine PM trend row
+PMTR-024-FLOW,WO-77323,HPU-27A,P-2701A,M-2701A,pump,2026-05-26 20:00,auto,reading,pump flow,L/min,41.20,Shift log,routine PM trend row
+PMTR-024-TEMP,WO-77323,HPU-27A,P-2701A,M-2701A,reservoir,2026-05-26 20:00,auto,reading,oil temperature,degC,56.14,Shift log,routine PM trend row
+PMTR-024-FDP,WO-77323,HPU-27A,P-2701A,M-2701A,pressure filter,2026-05-26 20:00,auto,reading,pressure filter differential pressure,bar,1.51,Shift log,routine PM trend row
+PMTR-024-MOT,WO-77323,HPU-27A,P-2701A,M-2701A,motor,2026-05-26 20:00,auto,reading,motor current,A,51.34,Shift log,routine PM trend row
+PMTR-025-PRES,WO-77324,HPU-27A,P-2701A,M-2701A,pressure control,2026-05-27 08:00,auto,reading,system pressure,bar,173.01,Shift log,routine PM trend row
+PMTR-025-FLOW,WO-77324,HPU-27A,P-2701A,M-2701A,pump,2026-05-27 08:00,auto,reading,pump flow,L/min,41.18,Shift log,routine PM trend row
+PMTR-025-TEMP,WO-77324,HPU-27A,P-2701A,M-2701A,reservoir,2026-05-27 08:00,auto,reading,oil temperature,degC,56.32,Shift log,routine PM trend row
+PMTR-025-FDP,WO-77324,HPU-27A,P-2701A,M-2701A,pressure filter,2026-05-27 08:00,auto,reading,pressure filter differential pressure,bar,1.53,Shift log,routine PM trend row
+PMTR-025-MOT,WO-77324,HPU-27A,P-2701A,M-2701A,motor,2026-05-27 08:00,auto,reading,motor current,A,51.42,Shift log,routine PM trend row
+PMTR-026-PRES,WO-77325,HPU-27A,P-2701A,M-2701A,pressure control,2026-05-27 20:00,auto,reading,system pressure,bar,173.12,Shift log,routine PM trend row
+PMTR-026-FLOW,WO-77325,HPU-27A,P-2701A,M-2701A,pump,2026-05-27 20:00,auto,reading,pump flow,L/min,41.10,Shift log,routine PM trend row
+PMTR-026-TEMP,WO-77325,HPU-27A,P-2701A,M-2701A,reservoir,2026-05-27 20:00,auto,reading,oil temperature,degC,56.50,Shift log,routine PM trend row
+PMTR-026-FDP,WO-77325,HPU-27A,P-2701A,M-2701A,pressure filter,2026-05-27 20:00,auto,reading,pressure filter differential pressure,bar,1.55,Shift log,routine PM trend row
+PMTR-026-MOT,WO-77325,HPU-27A,P-2701A,M-2701A,motor,2026-05-27 20:00,auto,reading,motor current,A,51.50,Shift log,routine PM trend row
+PMTR-027-PRES,WO-77326,HPU-27A,P-2701A,M-2701A,pressure control,2026-05-28 08:00,auto,reading,system pressure,bar,173.35,Shift log,routine PM trend row
+PMTR-027-FLOW,WO-77326,HPU-27A,P-2701A,M-2701A,pump,2026-05-28 08:00,auto,reading,pump flow,L/min,41.00,Shift log,routine PM trend row
+PMTR-027-TEMP,WO-77326,HPU-27A,P-2701A,M-2701A,reservoir,2026-05-28 08:00,auto,reading,oil temperature,degC,56.68,Shift log,routine PM trend row
+PMTR-027-FDP,WO-77326,HPU-27A,P-2701A,M-2701A,pressure filter,2026-05-28 08:00,auto,reading,pressure filter differential pressure,bar,1.57,Shift log,routine PM trend row
+PMTR-027-MOT,WO-77326,HPU-27A,P-2701A,M-2701A,motor,2026-05-28 08:00,auto,reading,motor current,A,51.58,Shift log,routine PM trend row
+PMTR-028-PRES,WO-77327,HPU-27A,P-2701A,M-2701A,pressure control,2026-05-28 20:00,auto,reading,system pressure,bar,173.68,Shift log,routine PM trend row
+PMTR-028-FLOW,WO-77327,HPU-27A,P-2701A,M-2701A,pump,2026-05-28 20:00,auto,reading,pump flow,L/min,40.85,Shift log,routine PM trend row
+PMTR-028-TEMP,WO-77327,HPU-27A,P-2701A,M-2701A,reservoir,2026-05-28 20:00,auto,reading,oil temperature,degC,56.86,Shift log,routine PM trend row
+PMTR-028-FDP,WO-77327,HPU-27A,P-2701A,M-2701A,pressure filter,2026-05-28 20:00,auto,reading,pressure filter differential pressure,bar,1.59,Shift log,routine PM trend row
+PMTR-028-MOT,WO-77327,HPU-27A,P-2701A,M-2701A,motor,2026-05-28 20:00,auto,reading,motor current,A,51.66,Shift log,routine PM trend row
+PMTR-029-PRES,WO-77328,HPU-27A,P-2701A,M-2701A,pressure control,2026-05-29 08:00,auto,reading,system pressure,bar,174.11,Shift log,routine PM trend row
+PMTR-029-FLOW,WO-77328,HPU-27A,P-2701A,M-2701A,pump,2026-05-29 08:00,auto,reading,pump flow,L/min,40.70,Shift log,routine PM trend row
+PMTR-029-TEMP,WO-77328,HPU-27A,P-2701A,M-2701A,reservoir,2026-05-29 08:00,auto,reading,oil temperature,degC,57.04,Shift log,routine PM trend row
+PMTR-029-FDP,WO-77328,HPU-27A,P-2701A,M-2701A,pressure filter,2026-05-29 08:00,auto,reading,pressure filter differential pressure,bar,1.61,Shift log,routine PM trend row
+PMTR-029-MOT,WO-77328,HPU-27A,P-2701A,M-2701A,motor,2026-05-29 08:00,auto,reading,motor current,A,51.74,Shift log,routine PM trend row
+PMTR-030-PRES,WO-77329,HPU-27A,P-2701A,M-2701A,pressure control,2026-05-29 20:00,auto,reading,system pressure,bar,174.61,Shift log,routine PM trend row
+PMTR-030-FLOW,WO-77329,HPU-27A,P-2701A,M-2701A,pump,2026-05-29 20:00,auto,reading,pump flow,L/min,40.53,Shift log,routine PM trend row
+PMTR-030-TEMP,WO-77329,HPU-27A,P-2701A,M-2701A,reservoir,2026-05-29 20:00,auto,reading,oil temperature,degC,57.22,Shift log,routine PM trend row
+PMTR-030-FDP,WO-77329,HPU-27A,P-2701A,M-2701A,pressure filter,2026-05-29 20:00,auto,reading,pressure filter differential pressure,bar,1.63,Shift log,routine PM trend row
+PMTR-030-MOT,WO-77329,HPU-27A,P-2701A,M-2701A,motor,2026-05-29 20:00,auto,reading,motor current,A,51.82,Shift log,routine PM trend row
+PMTR-031-PRES,WO-77330,HPU-27A,P-2701A,M-2701A,pressure control,2026-05-30 08:00,auto,reading,system pressure,bar,175.16,Shift log,routine PM trend row
+PMTR-031-FLOW,WO-77330,HPU-27A,P-2701A,M-2701A,pump,2026-05-30 08:00,auto,reading,pump flow,L/min,40.38,Shift log,routine PM trend row
+PMTR-031-TEMP,WO-77330,HPU-27A,P-2701A,M-2701A,reservoir,2026-05-30 08:00,auto,reading,oil temperature,degC,57.40,Shift log,routine PM trend row
+PMTR-031-FDP,WO-77330,HPU-27A,P-2701A,M-2701A,pressure filter,2026-05-30 08:00,auto,reading,pressure filter differential pressure,bar,1.65,Shift log,routine PM trend row
+PMTR-031-MOT,WO-77330,HPU-27A,P-2701A,M-2701A,motor,2026-05-30 08:00,auto,reading,motor current,A,51.90,Shift log,routine PM trend row
+PMTR-032-PRES,WO-77331,HPU-27A,P-2701A,M-2701A,pressure control,2026-05-30 20:00,auto,reading,system pressure,bar,175.75,Shift log,routine PM trend row
+PMTR-032-FLOW,WO-77331,HPU-27A,P-2701A,M-2701A,pump,2026-05-30 20:00,auto,reading,pump flow,L/min,40.25,Shift log,routine PM trend row
+PMTR-032-TEMP,WO-77331,HPU-27A,P-2701A,M-2701A,reservoir,2026-05-30 20:00,auto,reading,oil temperature,degC,57.58,Shift log,routine PM trend row
+PMTR-032-FDP,WO-77331,HPU-27A,P-2701A,M-2701A,pressure filter,2026-05-30 20:00,auto,reading,pressure filter differential pressure,bar,1.67,Shift log,routine PM trend row
+PMTR-032-MOT,WO-77331,HPU-27A,P-2701A,M-2701A,motor,2026-05-30 20:00,auto,reading,motor current,A,51.98,Shift log,routine PM trend row
+PMTR-033-PRES,WO-77332,HPU-27A,P-2701A,M-2701A,pressure control,2026-05-31 08:00,auto,reading,system pressure,bar,176.35,Shift log,routine PM trend row
+PMTR-033-FLOW,WO-77332,HPU-27A,P-2701A,M-2701A,pump,2026-05-31 08:00,auto,reading,pump flow,L/min,40.16,Shift log,routine PM trend row
+PMTR-033-TEMP,WO-77332,HPU-27A,P-2701A,M-2701A,reservoir,2026-05-31 08:00,auto,reading,oil temperature,degC,57.76,Shift log,routine PM trend row
+PMTR-033-FDP,WO-77332,HPU-27A,P-2701A,M-2701A,pressure filter,2026-05-31 08:00,auto,reading,pressure filter differential pressure,bar,1.69,Shift log,routine PM trend row
+PMTR-033-MOT,WO-77332,HPU-27A,P-2701A,M-2701A,motor,2026-05-31 08:00,auto,reading,motor current,A,52.06,Shift log,routine PM trend row
+PMTR-034-PRES,WO-77333,HPU-27A,P-2701A,M-2701A,pressure control,2026-05-31 20:00,auto,reading,system pressure,bar,176.93,Shift log,routine PM trend row
+PMTR-034-FLOW,WO-77333,HPU-27A,P-2701A,M-2701A,pump,2026-05-31 20:00,auto,reading,pump flow,L/min,40.11,Shift log,routine PM trend row
+PMTR-034-TEMP,WO-77333,HPU-27A,P-2701A,M-2701A,reservoir,2026-05-31 20:00,auto,reading,oil temperature,degC,57.94,Shift log,routine PM trend row
+PMTR-034-FDP,WO-77333,HPU-27A,P-2701A,M-2701A,pressure filter,2026-05-31 20:00,auto,reading,pressure filter differential pressure,bar,1.71,Shift log,routine PM trend row
+PMTR-034-MOT,WO-77333,HPU-27A,P-2701A,M-2701A,motor,2026-05-31 20:00,auto,reading,motor current,A,52.14,Shift log,routine PM trend row
+PMTR-035-PRES,WO-77334,HPU-27A,P-2701A,M-2701A,pressure control,2026-06-01 08:00,auto,reading,system pressure,bar,177.48,Shift log,routine PM trend row
+PMTR-035-FLOW,WO-77334,HPU-27A,P-2701A,M-2701A,pump,2026-06-01 08:00,auto,reading,pump flow,L/min,40.10,Shift log,routine PM trend row
+PMTR-035-TEMP,WO-77334,HPU-27A,P-2701A,M-2701A,reservoir,2026-06-01 08:00,auto,reading,oil temperature,degC,58.12,Shift log,routine PM trend row
+PMTR-035-FDP,WO-77334,HPU-27A,P-2701A,M-2701A,pressure filter,2026-06-01 08:00,auto,reading,pressure filter differential pressure,bar,1.73,Shift log,routine PM trend row
+PMTR-035-MOT,WO-77334,HPU-27A,P-2701A,M-2701A,motor,2026-06-01 08:00,auto,reading,motor current,A,52.22,Shift log,routine PM trend row
+PMTR-036-PRES,WO-77335,HPU-27A,P-2701A,M-2701A,pressure control,2026-06-01 20:00,auto,reading,system pressure,bar,177.97,Shift log,routine PM trend row
+PMTR-036-FLOW,WO-77335,HPU-27A,P-2701A,M-2701A,pump,2026-06-01 20:00,auto,reading,pump flow,L/min,40.14,Shift log,routine PM trend row
+PMTR-036-TEMP,WO-77335,HPU-27A,P-2701A,M-2701A,reservoir,2026-06-01 20:00,auto,reading,oil temperature,degC,58.30,Shift log,routine PM trend row
+PMTR-036-FDP,WO-77335,HPU-27A,P-2701A,M-2701A,pressure filter,2026-06-01 20:00,auto,reading,pressure filter differential pressure,bar,1.75,Shift log,routine PM trend row
+PMTR-036-MOT,WO-77335,HPU-27A,P-2701A,M-2701A,motor,2026-06-01 20:00,auto,reading,motor current,A,52.30,Shift log,routine PM trend row
+PMTR-037-PRES,WO-77336,HPU-27A,P-2701A,M-2701A,pressure control,2026-06-02 08:00,auto,reading,system pressure,bar,178.38,Shift log,routine PM trend row
+PMTR-037-FLOW,WO-77336,HPU-27A,P-2701A,M-2701A,pump,2026-06-02 08:00,auto,reading,pump flow,L/min,40.21,Shift log,routine PM trend row
+PMTR-037-TEMP,WO-77336,HPU-27A,P-2701A,M-2701A,reservoir,2026-06-02 08:00,auto,reading,oil temperature,degC,58.48,Shift log,routine PM trend row
+PMTR-037-FDP,WO-77336,HPU-27A,P-2701A,M-2701A,pressure filter,2026-06-02 08:00,auto,reading,pressure filter differential pressure,bar,1.77,Shift log,routine PM trend row
+PMTR-037-MOT,WO-77336,HPU-27A,P-2701A,M-2701A,motor,2026-06-02 08:00,auto,reading,motor current,A,52.38,Shift log,routine PM trend row
+PMTR-038-PRES,WO-77337,HPU-27A,P-2701A,M-2701A,pressure control,2026-06-02 20:00,auto,reading,system pressure,bar,178.70,Shift log,routine PM trend row
+PMTR-038-FLOW,WO-77337,HPU-27A,P-2701A,M-2701A,pump,2026-06-02 20:00,auto,reading,pump flow,L/min,40.30,Shift log,routine PM trend row
+PMTR-038-TEMP,WO-77337,HPU-27A,P-2701A,M-2701A,reservoir,2026-06-02 20:00,auto,reading,oil temperature,degC,58.66,Shift log,routine PM trend row
+PMTR-038-FDP,WO-77337,HPU-27A,P-2701A,M-2701A,pressure filter,2026-06-02 20:00,auto,reading,pressure filter differential pressure,bar,1.79,Shift log,routine PM trend row
+PMTR-038-MOT,WO-77337,HPU-27A,P-2701A,M-2701A,motor,2026-06-02 20:00,auto,reading,motor current,A,52.46,Shift log,routine PM trend row
+PMTR-039-PRES,WO-77338,HPU-27A,P-2701A,M-2701A,pressure control,2026-06-03 08:00,auto,reading,system pressure,bar,178.90,Shift log,routine PM trend row
+PMTR-039-FLOW,WO-77338,HPU-27A,P-2701A,M-2701A,pump,2026-06-03 08:00,auto,reading,pump flow,L/min,40.40,Shift log,routine PM trend row
+PMTR-039-TEMP,WO-77338,HPU-27A,P-2701A,M-2701A,reservoir,2026-06-03 08:00,auto,reading,oil temperature,degC,58.84,Shift log,routine PM trend row
+PMTR-039-FDP,WO-77338,HPU-27A,P-2701A,M-2701A,pressure filter,2026-06-03 08:00,auto,reading,pressure filter differential pressure,bar,1.81,Shift log,routine PM trend row
+PMTR-039-MOT,WO-77338,HPU-27A,P-2701A,M-2701A,motor,2026-06-03 08:00,auto,reading,motor current,A,52.54,Shift log,routine PM trend row
+PMTR-040-PRES,WO-77339,HPU-27A,P-2701A,M-2701A,pressure control,2026-06-03 20:00,auto,reading,system pressure,bar,179.00,Shift log,routine PM trend row
+PMTR-040-FLOW,WO-77339,HPU-27A,P-2701A,M-2701A,pump,2026-06-03 20:00,auto,reading,pump flow,L/min,40.50,Shift log,routine PM trend row
+PMTR-040-TEMP,WO-77339,HPU-27A,P-2701A,M-2701A,reservoir,2026-06-03 20:00,auto,reading,oil temperature,degC,59.02,Shift log,routine PM trend row
+PMTR-040-FDP,WO-77339,HPU-27A,P-2701A,M-2701A,pressure filter,2026-06-03 20:00,auto,reading,pressure filter differential pressure,bar,1.83,Shift log,routine PM trend row
+PMTR-040-MOT,WO-77339,HPU-27A,P-2701A,M-2701A,motor,2026-06-03 20:00,auto,reading,motor current,A,52.62,Shift log,routine PM trend row
+PMTR-041-PRES,WO-77340,HPU-27A,P-2701A,M-2701A,pressure control,2026-06-04 08:00,auto,reading,system pressure,bar,178.97,Shift log,routine PM trend row
+PMTR-041-FLOW,WO-77340,HPU-27A,P-2701A,M-2701A,pump,2026-06-04 08:00,auto,reading,pump flow,L/min,40.58,Shift log,routine PM trend row
+PMTR-041-TEMP,WO-77340,HPU-27A,P-2701A,M-2701A,reservoir,2026-06-04 08:00,auto,reading,oil temperature,degC,59.20,Shift log,routine PM trend row
+PMTR-041-FDP,WO-77340,HPU-27A,P-2701A,M-2701A,pressure filter,2026-06-04 08:00,auto,reading,pressure filter differential pressure,bar,1.85,Shift log,routine PM trend row
+PMTR-041-MOT,WO-77340,HPU-27A,P-2701A,M-2701A,motor,2026-06-04 08:00,auto,reading,motor current,A,52.70,Shift log,routine PM trend row
+PMTR-042-PRES,WO-77341,HPU-27A,P-2701A,M-2701A,pressure control,2026-06-04 20:00,auto,reading,system pressure,bar,178.82,Shift log,routine PM trend row
+PMTR-042-FLOW,WO-77341,HPU-27A,P-2701A,M-2701A,pump,2026-06-04 20:00,auto,reading,pump flow,L/min,40.63,Shift log,routine PM trend row
+PMTR-042-TEMP,WO-77341,HPU-27A,P-2701A,M-2701A,reservoir,2026-06-04 20:00,auto,reading,oil temperature,degC,63.38,Shift log,routine PM trend row
+PMTR-042-FDP,WO-77341,HPU-27A,P-2701A,M-2701A,pressure filter,2026-06-04 20:00,auto,reading,pressure filter differential pressure,bar,1.87,Shift log,routine PM trend row
+PMTR-042-MOT,WO-77341,HPU-27A,P-2701A,M-2701A,motor,2026-06-04 20:00,auto,reading,motor current,A,52.78,Shift log,routine PM trend row
+PMTR-043-PRES,WO-77342,HPU-27A,P-2701A,M-2701A,pressure control,2026-06-05 08:00,auto,reading,system pressure,bar,178.56,Shift log,routine PM trend row
+PMTR-043-FLOW,WO-77342,HPU-27A,P-2701A,M-2701A,pump,2026-06-05 08:00,auto,reading,pump flow,L/min,40.64,Shift log,routine PM trend row
+PMTR-043-TEMP,WO-77342,HPU-27A,P-2701A,M-2701A,reservoir,2026-06-05 08:00,auto,reading,oil temperature,degC,63.56,Shift log,routine PM trend row
+PMTR-043-FDP,WO-77342,HPU-27A,P-2701A,M-2701A,pressure filter,2026-06-05 08:00,auto,reading,pressure filter differential pressure,bar,1.89,Shift log,routine PM trend row
+PMTR-043-MOT,WO-77342,HPU-27A,P-2701A,M-2701A,motor,2026-06-05 08:00,auto,reading,motor current,A,52.86,Shift log,routine PM trend row
+PMTR-044-PRES,WO-77343,HPU-27A,P-2701A,M-2701A,pressure control,2026-06-05 20:00,auto,reading,system pressure,bar,182.20,Shift log,routine PM trend row
+PMTR-044-FLOW,WO-77343,HPU-27A,P-2701A,M-2701A,pump,2026-06-05 20:00,auto,reading,pump flow,L/min,40.60,Shift log,routine PM trend row
+PMTR-044-TEMP,WO-77343,HPU-27A,P-2701A,M-2701A,reservoir,2026-06-05 20:00,auto,reading,oil temperature,degC,63.74,Shift log,routine PM trend row
+PMTR-044-FDP,WO-77343,HPU-27A,P-2701A,M-2701A,pressure filter,2026-06-05 20:00,auto,reading,pressure filter differential pressure,bar,1.91,Shift log,routine PM trend row
+PMTR-044-MOT,WO-77343,HPU-27A,P-2701A,M-2701A,motor,2026-06-05 20:00,auto,reading,motor current,A,52.94,Shift log,routine PM trend row
+PMTR-045-PRES,WO-77344,HPU-27A,P-2701A,M-2701A,pressure control,2026-06-06 08:00,auto,reading,system pressure,bar,181.75,Shift log,routine PM trend row
+PMTR-045-FLOW,WO-77344,HPU-27A,P-2701A,M-2701A,pump,2026-06-06 08:00,auto,reading,pump flow,L/min,40.53,Shift log,routine PM trend row
+PMTR-045-TEMP,WO-77344,HPU-27A,P-2701A,M-2701A,reservoir,2026-06-06 08:00,auto,reading,oil temperature,degC,63.92,Shift log,routine PM trend row
+PMTR-045-FDP,WO-77344,HPU-27A,P-2701A,M-2701A,pressure filter,2026-06-06 08:00,auto,reading,pressure filter differential pressure,bar,1.93,Shift log,routine PM trend row
+PMTR-045-MOT,WO-77344,HPU-27A,P-2701A,M-2701A,motor,2026-06-06 08:00,auto,reading,motor current,A,53.02,Shift log,routine PM trend row
+PMTR-046-PRES,WO-77345,HPU-27A,P-2701A,M-2701A,pressure control,2026-06-06 20:00,auto,reading,system pressure,bar,181.24,Shift log,routine PM trend row
+PMTR-046-FLOW,WO-77345,HPU-27A,P-2701A,M-2701A,pump,2026-06-06 20:00,auto,reading,pump flow,L/min,40.41,Shift log,routine PM trend row
+PMTR-046-TEMP,WO-77345,HPU-27A,P-2701A,M-2701A,reservoir,2026-06-06 20:00,auto,reading,oil temperature,degC,64.10,Shift log,routine PM trend row
+PMTR-046-FDP,WO-77345,HPU-27A,P-2701A,M-2701A,pressure filter,2026-06-06 20:00,auto,reading,pressure filter differential pressure,bar,1.95,Shift log,routine PM trend row
+PMTR-046-MOT,WO-77345,HPU-27A,P-2701A,M-2701A,motor,2026-06-06 20:00,auto,reading,motor current,A,53.10,Shift log,routine PM trend row
+PMTR-047-PRES,WO-77346,HPU-27A,P-2701A,M-2701A,pressure control,2026-06-07 08:00,auto,reading,system pressure,bar,180.67,Shift log,routine PM trend row
+PMTR-047-FLOW,WO-77346,HPU-27A,P-2701A,M-2701A,pump,2026-06-07 08:00,auto,reading,pump flow,L/min,40.27,Shift log,routine PM trend row
+PMTR-047-TEMP,WO-77346,HPU-27A,P-2701A,M-2701A,reservoir,2026-06-07 08:00,auto,reading,oil temperature,degC,64.28,Shift log,routine PM trend row
+PMTR-047-FDP,WO-77346,HPU-27A,P-2701A,M-2701A,pressure filter,2026-06-07 08:00,auto,reading,pressure filter differential pressure,bar,2.32,Shift log,routine PM trend row
+PMTR-047-MOT,WO-77346,HPU-27A,P-2701A,M-2701A,motor,2026-06-07 08:00,auto,reading,motor current,A,54.98,Shift log,routine PM trend row
+PMTR-048-PRES,WO-77347,HPU-27A,P-2701A,M-2701A,pressure control,2026-06-07 20:00,auto,reading,system pressure,bar,180.07,Shift log,routine PM trend row
+PMTR-048-FLOW,WO-77347,HPU-27A,P-2701A,M-2701A,pump,2026-06-07 20:00,auto,reading,pump flow,L/min,40.11,Shift log,routine PM trend row
+PMTR-048-TEMP,WO-77347,HPU-27A,P-2701A,M-2701A,reservoir,2026-06-07 20:00,auto,reading,oil temperature,degC,64.46,Shift log,routine PM trend row
+PMTR-048-FDP,WO-77347,HPU-27A,P-2701A,M-2701A,pressure filter,2026-06-07 20:00,auto,reading,pressure filter differential pressure,bar,2.34,Shift log,routine PM trend row
+PMTR-048-MOT,WO-77347,HPU-27A,P-2701A,M-2701A,motor,2026-06-07 20:00,auto,reading,motor current,A,55.06,Shift log,routine PM trend row
+PMTR-049-PRES,WO-77348,HPU-27A,P-2701A,M-2701A,pressure control,2026-06-08 08:00,auto,reading,system pressure,bar,179.48,Shift log,routine PM trend row
+PMTR-049-FLOW,WO-77348,HPU-27A,P-2701A,M-2701A,pump,2026-06-08 08:00,auto,reading,pump flow,L/min,39.94,Shift log,routine PM trend row
+PMTR-049-TEMP,WO-77348,HPU-27A,P-2701A,M-2701A,reservoir,2026-06-08 08:00,auto,reading,oil temperature,degC,64.64,Shift log,routine PM trend row
+PMTR-049-FDP,WO-77348,HPU-27A,P-2701A,M-2701A,pressure filter,2026-06-08 08:00,auto,reading,pressure filter differential pressure,bar,2.36,Shift log,routine PM trend row
+PMTR-049-MOT,WO-77348,HPU-27A,P-2701A,M-2701A,motor,2026-06-08 08:00,auto,reading,motor current,A,55.14,Shift log,routine PM trend row
+PMTR-050-PRES,WO-77349,HPU-27A,P-2701A,M-2701A,pressure control,2026-06-08 20:00,auto,reading,system pressure,bar,178.90,Shift log,routine PM trend row
+PMTR-050-FLOW,WO-77349,HPU-27A,P-2701A,M-2701A,pump,2026-06-08 20:00,auto,reading,pump flow,L/min,39.80,Shift log,routine PM trend row
+PMTR-050-TEMP,WO-77349,HPU-27A,P-2701A,M-2701A,reservoir,2026-06-08 20:00,auto,reading,oil temperature,degC,64.82,Shift log,routine PM trend row
+PMTR-050-FDP,WO-77349,HPU-27A,P-2701A,M-2701A,pressure filter,2026-06-08 20:00,auto,reading,pressure filter differential pressure,bar,2.38,Shift log,routine PM trend row
+PMTR-050-MOT,WO-77349,HPU-27A,P-2701A,M-2701A,motor,2026-06-08 20:00,auto,reading,motor current,A,55.22,Shift log,routine PM trend row
+PMTR-051-PRES,WO-77350,HPU-27A,P-2701A,M-2701A,pressure control,2026-06-09 08:00,auto,reading,system pressure,bar,178.37,Shift log,routine PM trend row
+PMTR-051-FLOW,WO-77350,HPU-27A,P-2701A,M-2701A,pump,2026-06-09 08:00,auto,reading,pump flow,L/min,39.67,Shift log,routine PM trend row
+PMTR-051-TEMP,WO-77350,HPU-27A,P-2701A,M-2701A,reservoir,2026-06-09 08:00,auto,reading,oil temperature,degC,65.00,Shift log,routine PM trend row
+PMTR-051-FDP,WO-77350,HPU-27A,P-2701A,M-2701A,pressure filter,2026-06-09 08:00,auto,reading,pressure filter differential pressure,bar,2.40,Shift log,routine PM trend row
+PMTR-051-MOT,WO-77350,HPU-27A,P-2701A,M-2701A,motor,2026-06-09 08:00,auto,reading,motor current,A,55.30,Shift log,routine PM trend row
+PMTR-052-PRES,WO-77351,HPU-27A,P-2701A,M-2701A,pressure control,2026-06-09 20:00,auto,reading,system pressure,bar,177.90,Shift log,routine PM trend row
+PMTR-052-FLOW,WO-77351,HPU-27A,P-2701A,M-2701A,pump,2026-06-09 20:00,auto,reading,pump flow,L/min,39.59,Shift log,routine PM trend row
+PMTR-052-TEMP,WO-77351,HPU-27A,P-2701A,M-2701A,reservoir,2026-06-09 20:00,auto,reading,oil temperature,degC,65.18,Shift log,routine PM trend row
+PMTR-052-FDP,WO-77351,HPU-27A,P-2701A,M-2701A,pressure filter,2026-06-09 20:00,auto,reading,pressure filter differential pressure,bar,2.42,Shift log,routine PM trend row
+PMTR-052-MOT,WO-77351,HPU-27A,P-2701A,M-2701A,motor,2026-06-09 20:00,auto,reading,motor current,A,55.38,Shift log,routine PM trend row
+PMTR-053-PRES,WO-77352,HPU-27A,P-2701A,M-2701A,pressure control,2026-06-10 08:00,auto,reading,system pressure,bar,177.52,Shift log,routine PM trend row
+PMTR-053-FLOW,WO-77352,HPU-27A,P-2701A,M-2701A,pump,2026-06-10 08:00,auto,reading,pump flow,L/min,39.54,Shift log,routine PM trend row
+PMTR-053-TEMP,WO-77352,HPU-27A,P-2701A,M-2701A,reservoir,2026-06-10 08:00,auto,reading,oil temperature,degC,65.36,Shift log,routine PM trend row
+PMTR-053-FDP,WO-77352,HPU-27A,P-2701A,M-2701A,pressure filter,2026-06-10 08:00,auto,reading,pressure filter differential pressure,bar,2.44,Shift log,routine PM trend row
+PMTR-053-MOT,WO-77352,HPU-27A,P-2701A,M-2701A,motor,2026-06-10 08:00,auto,reading,motor current,A,55.46,Shift log,routine PM trend row
+PMTR-054-PRES,WO-77353,HPU-27A,P-2701A,M-2701A,pressure control,2026-06-10 20:00,auto,reading,system pressure,bar,177.23,Shift log,routine PM trend row
+PMTR-054-FLOW,WO-77353,HPU-27A,P-2701A,M-2701A,pump,2026-06-10 20:00,auto,reading,pump flow,L/min,39.54,Shift log,routine PM trend row
+PMTR-054-TEMP,WO-77353,HPU-27A,P-2701A,M-2701A,reservoir,2026-06-10 20:00,auto,reading,oil temperature,degC,65.54,Shift log,routine PM trend row
+PMTR-054-FDP,WO-77353,HPU-27A,P-2701A,M-2701A,pressure filter,2026-06-10 20:00,auto,reading,pressure filter differential pressure,bar,2.46,Shift log,routine PM trend row
+PMTR-054-MOT,WO-77353,HPU-27A,P-2701A,M-2701A,motor,2026-06-10 20:00,auto,reading,motor current,A,55.54,Shift log,routine PM trend row
+PMTR-055-PRES,WO-77354,HPU-27A,P-2701A,M-2701A,pressure control,2026-06-11 08:00,auto,reading,system pressure,bar,177.06,Shift log,routine PM trend row
+PMTR-055-FLOW,WO-77354,HPU-27A,P-2701A,M-2701A,pump,2026-06-11 08:00,auto,reading,pump flow,L/min,39.58,Shift log,routine PM trend row
+PMTR-055-TEMP,WO-77354,HPU-27A,P-2701A,M-2701A,reservoir,2026-06-11 08:00,auto,reading,oil temperature,degC,65.72,Shift log,routine PM trend row
+PMTR-055-FDP,WO-77354,HPU-27A,P-2701A,M-2701A,pressure filter,2026-06-11 08:00,auto,reading,pressure filter differential pressure,bar,2.48,Shift log,routine PM trend row
+PMTR-055-MOT,WO-77354,HPU-27A,P-2701A,M-2701A,motor,2026-06-11 08:00,auto,reading,motor current,A,55.62,Shift log,routine PM trend row
+PMTR-056-PRES,WO-77355,HPU-27A,P-2701A,M-2701A,pressure control,2026-06-11 20:00,auto,reading,system pressure,bar,177.00,Shift log,routine PM trend row
+PMTR-056-FLOW,WO-77355,HPU-27A,P-2701A,M-2701A,pump,2026-06-11 20:00,auto,reading,pump flow,L/min,39.65,Shift log,routine PM trend row
+PMTR-056-TEMP,WO-77355,HPU-27A,P-2701A,M-2701A,reservoir,2026-06-11 20:00,auto,reading,oil temperature,degC,65.90,Shift log,routine PM trend row
+PMTR-056-FDP,WO-77355,HPU-27A,P-2701A,M-2701A,pressure filter,2026-06-11 20:00,auto,reading,pressure filter differential pressure,bar,2.50,Shift log,routine PM trend row
+PMTR-056-MOT,WO-77355,HPU-27A,P-2701A,M-2701A,motor,2026-06-11 20:00,auto,reading,motor current,A,55.70,Shift log,routine PM trend row
+PMTR-057-PRES,WO-77356,HPU-27A,P-2701A,M-2701A,pressure control,2026-06-12 08:00,auto,reading,system pressure,bar,177.06,Shift log,routine PM trend row
+PMTR-057-FLOW,WO-77356,HPU-27A,P-2701A,M-2701A,pump,2026-06-12 08:00,auto,reading,pump flow,L/min,39.75,Shift log,routine PM trend row
+PMTR-057-TEMP,WO-77356,HPU-27A,P-2701A,M-2701A,reservoir,2026-06-12 08:00,auto,reading,oil temperature,degC,66.08,Shift log,routine PM trend row
+PMTR-057-FDP,WO-77356,HPU-27A,P-2701A,M-2701A,pressure filter,2026-06-12 08:00,auto,reading,pressure filter differential pressure,bar,2.52,Shift log,routine PM trend row
+PMTR-057-MOT,WO-77356,HPU-27A,P-2701A,M-2701A,motor,2026-06-12 08:00,auto,reading,motor current,A,55.78,Shift log,routine PM trend row
+PMTR-058-PRES,WO-77357,HPU-27A,P-2701A,M-2701A,pressure control,2026-06-12 20:00,auto,reading,system pressure,bar,177.24,Shift log,routine PM trend row
+PMTR-058-FLOW,WO-77357,HPU-27A,P-2701A,M-2701A,pump,2026-06-12 20:00,auto,reading,pump flow,L/min,39.85,Shift log,routine PM trend row
+PMTR-058-TEMP,WO-77357,HPU-27A,P-2701A,M-2701A,reservoir,2026-06-12 20:00,auto,reading,oil temperature,degC,66.26,Shift log,routine PM trend row
+PMTR-058-FDP,WO-77357,HPU-27A,P-2701A,M-2701A,pressure filter,2026-06-12 20:00,auto,reading,pressure filter differential pressure,bar,2.54,Shift log,routine PM trend row
+PMTR-058-MOT,WO-77357,HPU-27A,P-2701A,M-2701A,motor,2026-06-12 20:00,auto,reading,motor current,A,55.86,Shift log,routine PM trend row
+PMTR-059-PRES,WO-77358,HPU-27A,P-2701A,M-2701A,pressure control,2026-06-13 08:00,auto,reading,system pressure,bar,177.53,Shift log,routine PM trend row
+PMTR-059-FLOW,WO-77358,HPU-27A,P-2701A,M-2701A,pump,2026-06-13 08:00,auto,reading,pump flow,L/min,39.95,Shift log,routine PM trend row
+PMTR-059-TEMP,WO-77358,HPU-27A,P-2701A,M-2701A,reservoir,2026-06-13 08:00,auto,reading,oil temperature,degC,66.44,Shift log,routine PM trend row
+PMTR-059-FDP,WO-77358,HPU-27A,P-2701A,M-2701A,pressure filter,2026-06-13 08:00,auto,reading,pressure filter differential pressure,bar,2.56,Shift log,routine PM trend row
+PMTR-059-MOT,WO-77358,HPU-27A,P-2701A,M-2701A,motor,2026-06-13 08:00,auto,reading,motor current,A,55.94,Shift log,routine PM trend row
+PMTR-060-PRES,WO-77359,HPU-27A,P-2701A,M-2701A,pressure control,2026-06-13 20:00,auto,reading,system pressure,bar,177.92,Shift log,routine PM trend row
+PMTR-060-FLOW,WO-77359,HPU-27A,P-2701A,M-2701A,pump,2026-06-13 20:00,auto,reading,pump flow,L/min,40.02,Shift log,routine PM trend row
+PMTR-060-TEMP,WO-77359,HPU-27A,P-2701A,M-2701A,reservoir,2026-06-13 20:00,auto,reading,oil temperature,degC,66.62,Shift log,routine PM trend row
+PMTR-060-FDP,WO-77359,HPU-27A,P-2701A,M-2701A,pressure filter,2026-06-13 20:00,auto,reading,pressure filter differential pressure,bar,2.58,Shift log,routine PM trend row
+PMTR-060-MOT,WO-77359,HPU-27A,P-2701A,M-2701A,motor,2026-06-13 20:00,auto,reading,motor current,A,56.02,Shift log,routine PM trend row

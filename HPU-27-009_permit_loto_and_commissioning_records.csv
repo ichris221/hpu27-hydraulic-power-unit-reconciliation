@@ -1,0 +1,289 @@
+record_id,hpu_tag,pump_tag,motor_tag,component,inspection_date,record_type,item_description,unit,value,permit_reference,closeout_reference,source_note
+PER-001,HPU-27A,P-2701A,M-2701A,LOTO,2026-06-04,permit,electrical isolation reference,text,confirmed,LOTO-27-0604-A,CO-27-0604-A,signed before reservoir opening
+PER-002,HPU-27A,P-2701A,M-2701A,LOTO,2026-06-07,permit,hydraulic pressure bleed-down reference,text,confirmed,,CO-27-0607-B,permit number not written on night handover
+PER-003,HPU-27A,P-2701A,M-2701A,permit,2026-06-08,permit,commissioning closeout reference,text,completed,PTW-27-0608-C,,closeout not assigned at handover
+COM-001,HPU-27A,P-2701A,M-2701A,pump,2026-06-08,commissioning,pump flow,L/min,41.2,PTW-27-0608-C,CO-27-0608,flow loop after filter change
+COM-002,HPU-27A,P-2701A,M-2701A,pressure control,2026-06-08,commissioning,system pressure,bar,181.0,PTW-27-0608-C,CO-27-0608,loaded stroke pressure
+COM-003,HPU-27A,P-2701A,M-2701A,filter,2026-06-08,commissioning,pressure filter differential pressure,bar,2.35,PTW-27-0608-C,CO-27-0608,warm filter reading
+COM-004,HPU-27A,P-2701A,M-2701A,temperature,2026-06-08,commissioning,oil temperature,degC,61.0,PTW-27-0608-C,CO-27-0608,after 45 minute test
+COM-005,HPU-27A,P-2701A,M-2701A,motor,2026-06-08,commissioning,motor current,A,50.6,PTW-27-0608-C,CO-27-0608,loaded current
+COM-006,HPU-27A,P-2701A,M-2701A,relief,2026-06-08,commissioning,relief valve setting,bar,205.0,PTW-27-0608-C,CO-27-0608,relief tested with gauge
+COM-007,HPU-27A,P-2701A,M-2701A,accumulator,2026-06-08,commissioning,accumulator precharge,bar,91.0,PTW-27-0608-C,CO-27-0608,cold precharge
+COM-008,HPU-27A,P-2701A,M-2701A,coupling,2026-06-08,commissioning,coupling horizontal offset,mm,0.10,PTW-27-0608-C,CO-27-0608,post-run check
+COM-009,HPU-27A,P-2701A,M-2701A,pump shaft,2026-06-08,commissioning,pump shaft runout at coupling,mm,0.06,PTW-27-0608-C,CO-27-0608,post-run check
+TXT-001,HPU-27A,P-2701A,M-2701A,operator note,2026-06-08,handover,return manifold wetness,text,still visible,PTW-27-0608-C,CO-27-0608,descriptive handover note
+CTR-001-PUMP,HPU-27A,P-2701A,M-2701A,pump,2026-06-08 09:00,commissioning trend,pump flow,L/min,41.20,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-001-SYSTEM,HPU-27A,P-2701A,M-2701A,pressure control,2026-06-08 09:00,commissioning trend,system pressure,bar,181.00,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-001-OIL,HPU-27A,P-2701A,M-2701A,temperature,2026-06-08 09:00,commissioning trend,oil temperature,degC,57.00,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-001-PRESSURE,HPU-27A,P-2701A,M-2701A,filter,2026-06-08 09:00,commissioning trend,pressure filter differential pressure,bar,2.32,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-001-MOTOR,HPU-27A,P-2701A,M-2701A,motor,2026-06-08 09:00,commissioning trend,motor current,A,50.60,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-002-PUMP,HPU-27A,P-2701A,M-2701A,pump,2026-06-08 09:15,commissioning trend,pump flow,L/min,41.21,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-002-SYSTEM,HPU-27A,P-2701A,M-2701A,pressure control,2026-06-08 09:15,commissioning trend,system pressure,bar,181.20,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-002-OIL,HPU-27A,P-2701A,M-2701A,temperature,2026-06-08 09:15,commissioning trend,oil temperature,degC,57.14,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-002-PRESSURE,HPU-27A,P-2701A,M-2701A,filter,2026-06-08 09:15,commissioning trend,pressure filter differential pressure,bar,2.32,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-002-MOTOR,HPU-27A,P-2701A,M-2701A,motor,2026-06-08 09:15,commissioning trend,motor current,A,50.63,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-003-PUMP,HPU-27A,P-2701A,M-2701A,pump,2026-06-08 09:30,commissioning trend,pump flow,L/min,41.23,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-003-SYSTEM,HPU-27A,P-2701A,M-2701A,pressure control,2026-06-08 09:30,commissioning trend,system pressure,bar,181.39,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-003-OIL,HPU-27A,P-2701A,M-2701A,temperature,2026-06-08 09:30,commissioning trend,oil temperature,degC,57.28,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-003-PRESSURE,HPU-27A,P-2701A,M-2701A,filter,2026-06-08 09:30,commissioning trend,pressure filter differential pressure,bar,2.33,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-003-MOTOR,HPU-27A,P-2701A,M-2701A,motor,2026-06-08 09:30,commissioning trend,motor current,A,50.66,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-004-PUMP,HPU-27A,P-2701A,M-2701A,pump,2026-06-08 09:45,commissioning trend,pump flow,L/min,41.24,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-004-SYSTEM,HPU-27A,P-2701A,M-2701A,pressure control,2026-06-08 09:45,commissioning trend,system pressure,bar,181.56,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-004-OIL,HPU-27A,P-2701A,M-2701A,temperature,2026-06-08 09:45,commissioning trend,oil temperature,degC,57.42,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-004-PRESSURE,HPU-27A,P-2701A,M-2701A,filter,2026-06-08 09:45,commissioning trend,pressure filter differential pressure,bar,2.33,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-004-MOTOR,HPU-27A,P-2701A,M-2701A,motor,2026-06-08 09:45,commissioning trend,motor current,A,50.69,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-005-PUMP,HPU-27A,P-2701A,M-2701A,pump,2026-06-08 10:00,commissioning trend,pump flow,L/min,41.24,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-005-SYSTEM,HPU-27A,P-2701A,M-2701A,pressure control,2026-06-08 10:00,commissioning trend,system pressure,bar,181.72,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-005-OIL,HPU-27A,P-2701A,M-2701A,temperature,2026-06-08 10:00,commissioning trend,oil temperature,degC,57.56,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-005-PRESSURE,HPU-27A,P-2701A,M-2701A,filter,2026-06-08 10:00,commissioning trend,pressure filter differential pressure,bar,2.34,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-005-MOTOR,HPU-27A,P-2701A,M-2701A,motor,2026-06-08 10:00,commissioning trend,motor current,A,50.72,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-006-PUMP,HPU-27A,P-2701A,M-2701A,pump,2026-06-08 10:15,commissioning trend,pump flow,L/min,41.24,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-006-SYSTEM,HPU-27A,P-2701A,M-2701A,pressure control,2026-06-08 10:15,commissioning trend,system pressure,bar,181.84,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-006-OIL,HPU-27A,P-2701A,M-2701A,temperature,2026-06-08 10:15,commissioning trend,oil temperature,degC,57.69,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-006-PRESSURE,HPU-27A,P-2701A,M-2701A,filter,2026-06-08 10:15,commissioning trend,pressure filter differential pressure,bar,2.34,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-006-MOTOR,HPU-27A,P-2701A,M-2701A,motor,2026-06-08 10:15,commissioning trend,motor current,A,50.75,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-007-PUMP,HPU-27A,P-2701A,M-2701A,pump,2026-06-08 10:30,commissioning trend,pump flow,L/min,41.23,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-007-SYSTEM,HPU-27A,P-2701A,M-2701A,pressure control,2026-06-08 10:30,commissioning trend,system pressure,bar,181.93,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-007-OIL,HPU-27A,P-2701A,M-2701A,temperature,2026-06-08 10:30,commissioning trend,oil temperature,degC,57.82,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-007-PRESSURE,HPU-27A,P-2701A,M-2701A,filter,2026-06-08 10:30,commissioning trend,pressure filter differential pressure,bar,2.34,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-007-MOTOR,HPU-27A,P-2701A,M-2701A,motor,2026-06-08 10:30,commissioning trend,motor current,A,50.78,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-008-PUMP,HPU-27A,P-2701A,M-2701A,pump,2026-06-08 10:45,commissioning trend,pump flow,L/min,41.21,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-008-SYSTEM,HPU-27A,P-2701A,M-2701A,pressure control,2026-06-08 10:45,commissioning trend,system pressure,bar,181.99,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-008-OIL,HPU-27A,P-2701A,M-2701A,temperature,2026-06-08 10:45,commissioning trend,oil temperature,degC,57.94,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-008-PRESSURE,HPU-27A,P-2701A,M-2701A,filter,2026-06-08 10:45,commissioning trend,pressure filter differential pressure,bar,2.35,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-008-MOTOR,HPU-27A,P-2701A,M-2701A,motor,2026-06-08 10:45,commissioning trend,motor current,A,50.81,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-009-PUMP,HPU-27A,P-2701A,M-2701A,pump,2026-06-08 11:00,commissioning trend,pump flow,L/min,41.19,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-009-SYSTEM,HPU-27A,P-2701A,M-2701A,pressure control,2026-06-08 11:00,commissioning trend,system pressure,bar,182.00,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-009-OIL,HPU-27A,P-2701A,M-2701A,temperature,2026-06-08 11:00,commissioning trend,oil temperature,degC,58.06,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-009-PRESSURE,HPU-27A,P-2701A,M-2701A,filter,2026-06-08 11:00,commissioning trend,pressure filter differential pressure,bar,2.35,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-009-MOTOR,HPU-27A,P-2701A,M-2701A,motor,2026-06-08 11:00,commissioning trend,motor current,A,50.84,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-010-PUMP,HPU-27A,P-2701A,M-2701A,pump,2026-06-08 11:15,commissioning trend,pump flow,L/min,41.16,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-010-SYSTEM,HPU-27A,P-2701A,M-2701A,pressure control,2026-06-08 11:15,commissioning trend,system pressure,bar,181.97,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-010-OIL,HPU-27A,P-2701A,M-2701A,temperature,2026-06-08 11:15,commissioning trend,oil temperature,degC,58.17,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-010-PRESSURE,HPU-27A,P-2701A,M-2701A,filter,2026-06-08 11:15,commissioning trend,pressure filter differential pressure,bar,2.36,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-010-MOTOR,HPU-27A,P-2701A,M-2701A,motor,2026-06-08 11:15,commissioning trend,motor current,A,50.87,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-011-PUMP,HPU-27A,P-2701A,M-2701A,pump,2026-06-08 11:30,commissioning trend,pump flow,L/min,41.12,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-011-SYSTEM,HPU-27A,P-2701A,M-2701A,pressure control,2026-06-08 11:30,commissioning trend,system pressure,bar,181.91,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-011-OIL,HPU-27A,P-2701A,M-2701A,temperature,2026-06-08 11:30,commissioning trend,oil temperature,degC,58.27,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-011-PRESSURE,HPU-27A,P-2701A,M-2701A,filter,2026-06-08 11:30,commissioning trend,pressure filter differential pressure,bar,2.36,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-011-MOTOR,HPU-27A,P-2701A,M-2701A,motor,2026-06-08 11:30,commissioning trend,motor current,A,50.90,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-012-PUMP,HPU-27A,P-2701A,M-2701A,pump,2026-06-08 11:45,commissioning trend,pump flow,L/min,41.08,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-012-SYSTEM,HPU-27A,P-2701A,M-2701A,pressure control,2026-06-08 11:45,commissioning trend,system pressure,bar,181.81,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-012-OIL,HPU-27A,P-2701A,M-2701A,temperature,2026-06-08 11:45,commissioning trend,oil temperature,degC,58.37,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-012-PRESSURE,HPU-27A,P-2701A,M-2701A,filter,2026-06-08 11:45,commissioning trend,pressure filter differential pressure,bar,2.36,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-012-MOTOR,HPU-27A,P-2701A,M-2701A,motor,2026-06-08 11:45,commissioning trend,motor current,A,50.93,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-013-PUMP,HPU-27A,P-2701A,M-2701A,pump,2026-06-08 12:00,commissioning trend,pump flow,L/min,41.04,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-013-SYSTEM,HPU-27A,P-2701A,M-2701A,pressure control,2026-06-08 12:00,commissioning trend,system pressure,bar,181.68,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-013-OIL,HPU-27A,P-2701A,M-2701A,temperature,2026-06-08 12:00,commissioning trend,oil temperature,degC,58.46,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-013-PRESSURE,HPU-27A,P-2701A,M-2701A,filter,2026-06-08 12:00,commissioning trend,pressure filter differential pressure,bar,2.37,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-013-MOTOR,HPU-27A,P-2701A,M-2701A,motor,2026-06-08 12:00,commissioning trend,motor current,A,50.96,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-014-PUMP,HPU-27A,P-2701A,M-2701A,pump,2026-06-08 12:15,commissioning trend,pump flow,L/min,40.99,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-014-SYSTEM,HPU-27A,P-2701A,M-2701A,pressure control,2026-06-08 12:15,commissioning trend,system pressure,bar,181.52,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-014-OIL,HPU-27A,P-2701A,M-2701A,temperature,2026-06-08 12:15,commissioning trend,oil temperature,degC,58.54,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-014-PRESSURE,HPU-27A,P-2701A,M-2701A,filter,2026-06-08 12:15,commissioning trend,pressure filter differential pressure,bar,2.37,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-014-MOTOR,HPU-27A,P-2701A,M-2701A,motor,2026-06-08 12:15,commissioning trend,motor current,A,50.99,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-015-PUMP,HPU-27A,P-2701A,M-2701A,pump,2026-06-08 12:30,commissioning trend,pump flow,L/min,40.95,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-015-SYSTEM,HPU-27A,P-2701A,M-2701A,pressure control,2026-06-08 12:30,commissioning trend,system pressure,bar,181.33,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-015-OIL,HPU-27A,P-2701A,M-2701A,temperature,2026-06-08 12:30,commissioning trend,oil temperature,degC,58.61,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-015-PRESSURE,HPU-27A,P-2701A,M-2701A,filter,2026-06-08 12:30,commissioning trend,pressure filter differential pressure,bar,2.38,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-015-MOTOR,HPU-27A,P-2701A,M-2701A,motor,2026-06-08 12:30,commissioning trend,motor current,A,51.02,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-016-PUMP,HPU-27A,P-2701A,M-2701A,pump,2026-06-08 12:45,commissioning trend,pump flow,L/min,40.91,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-016-SYSTEM,HPU-27A,P-2701A,M-2701A,pressure control,2026-06-08 12:45,commissioning trend,system pressure,bar,181.14,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-016-OIL,HPU-27A,P-2701A,M-2701A,temperature,2026-06-08 12:45,commissioning trend,oil temperature,degC,58.68,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-016-PRESSURE,HPU-27A,P-2701A,M-2701A,filter,2026-06-08 12:45,commissioning trend,pressure filter differential pressure,bar,2.38,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-016-MOTOR,HPU-27A,P-2701A,M-2701A,motor,2026-06-08 12:45,commissioning trend,motor current,A,51.05,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-017-PUMP,HPU-27A,P-2701A,M-2701A,pump,2026-06-08 13:00,commissioning trend,pump flow,L/min,40.87,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-017-SYSTEM,HPU-27A,P-2701A,M-2701A,pressure control,2026-06-08 13:00,commissioning trend,system pressure,bar,180.94,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-017-OIL,HPU-27A,P-2701A,M-2701A,temperature,2026-06-08 13:00,commissioning trend,oil temperature,degC,58.73,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-017-PRESSURE,HPU-27A,P-2701A,M-2701A,filter,2026-06-08 13:00,commissioning trend,pressure filter differential pressure,bar,2.38,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-017-MOTOR,HPU-27A,P-2701A,M-2701A,motor,2026-06-08 13:00,commissioning trend,motor current,A,51.08,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-018-PUMP,HPU-27A,P-2701A,M-2701A,pump,2026-06-08 13:15,commissioning trend,pump flow,L/min,40.84,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-018-SYSTEM,HPU-27A,P-2701A,M-2701A,pressure control,2026-06-08 13:15,commissioning trend,system pressure,bar,180.74,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-018-OIL,HPU-27A,P-2701A,M-2701A,temperature,2026-06-08 13:15,commissioning trend,oil temperature,degC,58.79,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-018-PRESSURE,HPU-27A,P-2701A,M-2701A,filter,2026-06-08 13:15,commissioning trend,pressure filter differential pressure,bar,2.39,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-018-MOTOR,HPU-27A,P-2701A,M-2701A,motor,2026-06-08 13:15,commissioning trend,motor current,A,51.11,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-019-PUMP,HPU-27A,P-2701A,M-2701A,pump,2026-06-08 13:30,commissioning trend,pump flow,L/min,40.81,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-019-SYSTEM,HPU-27A,P-2701A,M-2701A,pressure control,2026-06-08 13:30,commissioning trend,system pressure,bar,180.56,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-019-OIL,HPU-27A,P-2701A,M-2701A,temperature,2026-06-08 13:30,commissioning trend,oil temperature,degC,58.83,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-019-PRESSURE,HPU-27A,P-2701A,M-2701A,filter,2026-06-08 13:30,commissioning trend,pressure filter differential pressure,bar,2.39,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-019-MOTOR,HPU-27A,P-2701A,M-2701A,motor,2026-06-08 13:30,commissioning trend,motor current,A,51.14,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-020-PUMP,HPU-27A,P-2701A,M-2701A,pump,2026-06-08 13:45,commissioning trend,pump flow,L/min,40.80,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-020-SYSTEM,HPU-27A,P-2701A,M-2701A,pressure control,2026-06-08 13:45,commissioning trend,system pressure,bar,180.39,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-020-OIL,HPU-27A,P-2701A,M-2701A,temperature,2026-06-08 13:45,commissioning trend,oil temperature,degC,58.87,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-020-PRESSURE,HPU-27A,P-2701A,M-2701A,filter,2026-06-08 13:45,commissioning trend,pressure filter differential pressure,bar,2.40,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-020-MOTOR,HPU-27A,P-2701A,M-2701A,motor,2026-06-08 13:45,commissioning trend,motor current,A,51.17,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-021-PUMP,HPU-27A,P-2701A,M-2701A,pump,2026-06-08 14:00,commissioning trend,pump flow,L/min,40.78,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-021-SYSTEM,HPU-27A,P-2701A,M-2701A,pressure control,2026-06-08 14:00,commissioning trend,system pressure,bar,180.24,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-021-OIL,HPU-27A,P-2701A,M-2701A,temperature,2026-06-08 14:00,commissioning trend,oil temperature,degC,58.90,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-021-PRESSURE,HPU-27A,P-2701A,M-2701A,filter,2026-06-08 14:00,commissioning trend,pressure filter differential pressure,bar,2.40,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-021-MOTOR,HPU-27A,P-2701A,M-2701A,motor,2026-06-08 14:00,commissioning trend,motor current,A,51.20,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-022-PUMP,HPU-27A,P-2701A,M-2701A,pump,2026-06-08 14:15,commissioning trend,pump flow,L/min,40.78,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-022-SYSTEM,HPU-27A,P-2701A,M-2701A,pressure control,2026-06-08 14:15,commissioning trend,system pressure,bar,180.13,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-022-OIL,HPU-27A,P-2701A,M-2701A,temperature,2026-06-08 14:15,commissioning trend,oil temperature,degC,58.93,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-022-PRESSURE,HPU-27A,P-2701A,M-2701A,filter,2026-06-08 14:15,commissioning trend,pressure filter differential pressure,bar,2.40,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-022-MOTOR,HPU-27A,P-2701A,M-2701A,motor,2026-06-08 14:15,commissioning trend,motor current,A,51.23,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-023-PUMP,HPU-27A,P-2701A,M-2701A,pump,2026-06-08 14:30,commissioning trend,pump flow,L/min,40.79,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-023-SYSTEM,HPU-27A,P-2701A,M-2701A,pressure control,2026-06-08 14:30,commissioning trend,system pressure,bar,180.05,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-023-OIL,HPU-27A,P-2701A,M-2701A,temperature,2026-06-08 14:30,commissioning trend,oil temperature,degC,58.95,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-023-PRESSURE,HPU-27A,P-2701A,M-2701A,filter,2026-06-08 14:30,commissioning trend,pressure filter differential pressure,bar,2.41,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-023-MOTOR,HPU-27A,P-2701A,M-2701A,motor,2026-06-08 14:30,commissioning trend,motor current,A,51.26,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-024-PUMP,HPU-27A,P-2701A,M-2701A,pump,2026-06-08 14:45,commissioning trend,pump flow,L/min,40.79,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-024-SYSTEM,HPU-27A,P-2701A,M-2701A,pressure control,2026-06-08 14:45,commissioning trend,system pressure,bar,180.01,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-024-OIL,HPU-27A,P-2701A,M-2701A,temperature,2026-06-08 14:45,commissioning trend,oil temperature,degC,58.97,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-024-PRESSURE,HPU-27A,P-2701A,M-2701A,filter,2026-06-08 14:45,commissioning trend,pressure filter differential pressure,bar,2.41,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-024-MOTOR,HPU-27A,P-2701A,M-2701A,motor,2026-06-08 14:45,commissioning trend,motor current,A,51.29,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-025-PUMP,HPU-27A,P-2701A,M-2701A,pump,2026-06-08 15:00,commissioning trend,pump flow,L/min,40.81,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-025-SYSTEM,HPU-27A,P-2701A,M-2701A,pressure control,2026-06-08 15:00,commissioning trend,system pressure,bar,180.00,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-025-OIL,HPU-27A,P-2701A,M-2701A,temperature,2026-06-08 15:00,commissioning trend,oil temperature,degC,58.99,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-025-PRESSURE,HPU-27A,P-2701A,M-2701A,filter,2026-06-08 15:00,commissioning trend,pressure filter differential pressure,bar,2.42,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-025-MOTOR,HPU-27A,P-2701A,M-2701A,motor,2026-06-08 15:00,commissioning trend,motor current,A,51.32,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-026-PUMP,HPU-27A,P-2701A,M-2701A,pump,2026-06-08 15:15,commissioning trend,pump flow,L/min,40.82,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-026-SYSTEM,HPU-27A,P-2701A,M-2701A,pressure control,2026-06-08 15:15,commissioning trend,system pressure,bar,180.04,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-026-OIL,HPU-27A,P-2701A,M-2701A,temperature,2026-06-08 15:15,commissioning trend,oil temperature,degC,59.01,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-026-PRESSURE,HPU-27A,P-2701A,M-2701A,filter,2026-06-08 15:15,commissioning trend,pressure filter differential pressure,bar,2.42,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-026-MOTOR,HPU-27A,P-2701A,M-2701A,motor,2026-06-08 15:15,commissioning trend,motor current,A,51.35,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-027-PUMP,HPU-27A,P-2701A,M-2701A,pump,2026-06-08 15:30,commissioning trend,pump flow,L/min,40.84,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-027-SYSTEM,HPU-27A,P-2701A,M-2701A,pressure control,2026-06-08 15:30,commissioning trend,system pressure,bar,180.12,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-027-OIL,HPU-27A,P-2701A,M-2701A,temperature,2026-06-08 15:30,commissioning trend,oil temperature,degC,59.03,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-027-PRESSURE,HPU-27A,P-2701A,M-2701A,filter,2026-06-08 15:30,commissioning trend,pressure filter differential pressure,bar,2.42,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-027-MOTOR,HPU-27A,P-2701A,M-2701A,motor,2026-06-08 15:30,commissioning trend,motor current,A,51.38,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-028-PUMP,HPU-27A,P-2701A,M-2701A,pump,2026-06-08 15:45,commissioning trend,pump flow,L/min,40.85,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-028-SYSTEM,HPU-27A,P-2701A,M-2701A,pressure control,2026-06-08 15:45,commissioning trend,system pressure,bar,180.23,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-028-OIL,HPU-27A,P-2701A,M-2701A,temperature,2026-06-08 15:45,commissioning trend,oil temperature,degC,59.04,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-028-PRESSURE,HPU-27A,P-2701A,M-2701A,filter,2026-06-08 15:45,commissioning trend,pressure filter differential pressure,bar,2.43,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-028-MOTOR,HPU-27A,P-2701A,M-2701A,motor,2026-06-08 15:45,commissioning trend,motor current,A,51.41,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-029-PUMP,HPU-27A,P-2701A,M-2701A,pump,2026-06-08 16:00,commissioning trend,pump flow,L/min,40.86,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-029-SYSTEM,HPU-27A,P-2701A,M-2701A,pressure control,2026-06-08 16:00,commissioning trend,system pressure,bar,180.37,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-029-OIL,HPU-27A,P-2701A,M-2701A,temperature,2026-06-08 16:00,commissioning trend,oil temperature,degC,59.06,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-029-PRESSURE,HPU-27A,P-2701A,M-2701A,filter,2026-06-08 16:00,commissioning trend,pressure filter differential pressure,bar,2.43,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-029-MOTOR,HPU-27A,P-2701A,M-2701A,motor,2026-06-08 16:00,commissioning trend,motor current,A,51.44,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-030-PUMP,HPU-27A,P-2701A,M-2701A,pump,2026-06-08 16:15,commissioning trend,pump flow,L/min,40.86,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-030-SYSTEM,HPU-27A,P-2701A,M-2701A,pressure control,2026-06-08 16:15,commissioning trend,system pressure,bar,180.54,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-030-OIL,HPU-27A,P-2701A,M-2701A,temperature,2026-06-08 16:15,commissioning trend,oil temperature,degC,59.09,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-030-PRESSURE,HPU-27A,P-2701A,M-2701A,filter,2026-06-08 16:15,commissioning trend,pressure filter differential pressure,bar,2.44,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-030-MOTOR,HPU-27A,P-2701A,M-2701A,motor,2026-06-08 16:15,commissioning trend,motor current,A,51.47,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-031-PUMP,HPU-27A,P-2701A,M-2701A,pump,2026-06-08 16:30,commissioning trend,pump flow,L/min,40.86,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-031-SYSTEM,HPU-27A,P-2701A,M-2701A,pressure control,2026-06-08 16:30,commissioning trend,system pressure,bar,180.72,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-031-OIL,HPU-27A,P-2701A,M-2701A,temperature,2026-06-08 16:30,commissioning trend,oil temperature,degC,59.11,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-031-PRESSURE,HPU-27A,P-2701A,M-2701A,filter,2026-06-08 16:30,commissioning trend,pressure filter differential pressure,bar,2.44,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-031-MOTOR,HPU-27A,P-2701A,M-2701A,motor,2026-06-08 16:30,commissioning trend,motor current,A,51.50,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-032-PUMP,HPU-27A,P-2701A,M-2701A,pump,2026-06-08 16:45,commissioning trend,pump flow,L/min,40.85,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-032-SYSTEM,HPU-27A,P-2701A,M-2701A,pressure control,2026-06-08 16:45,commissioning trend,system pressure,bar,180.92,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-032-OIL,HPU-27A,P-2701A,M-2701A,temperature,2026-06-08 16:45,commissioning trend,oil temperature,degC,59.15,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-032-PRESSURE,HPU-27A,P-2701A,M-2701A,filter,2026-06-08 16:45,commissioning trend,pressure filter differential pressure,bar,2.44,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-032-MOTOR,HPU-27A,P-2701A,M-2701A,motor,2026-06-08 16:45,commissioning trend,motor current,A,51.53,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-033-PUMP,HPU-27A,P-2701A,M-2701A,pump,2026-06-08 17:00,commissioning trend,pump flow,L/min,40.84,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-033-SYSTEM,HPU-27A,P-2701A,M-2701A,pressure control,2026-06-08 17:00,commissioning trend,system pressure,bar,181.12,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-033-OIL,HPU-27A,P-2701A,M-2701A,temperature,2026-06-08 17:00,commissioning trend,oil temperature,degC,59.18,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-033-PRESSURE,HPU-27A,P-2701A,M-2701A,filter,2026-06-08 17:00,commissioning trend,pressure filter differential pressure,bar,2.45,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-033-MOTOR,HPU-27A,P-2701A,M-2701A,motor,2026-06-08 17:00,commissioning trend,motor current,A,51.56,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-034-PUMP,HPU-27A,P-2701A,M-2701A,pump,2026-06-08 17:15,commissioning trend,pump flow,L/min,40.82,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-034-SYSTEM,HPU-27A,P-2701A,M-2701A,pressure control,2026-06-08 17:15,commissioning trend,system pressure,bar,181.31,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-034-OIL,HPU-27A,P-2701A,M-2701A,temperature,2026-06-08 17:15,commissioning trend,oil temperature,degC,59.22,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-034-PRESSURE,HPU-27A,P-2701A,M-2701A,filter,2026-06-08 17:15,commissioning trend,pressure filter differential pressure,bar,2.45,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-034-MOTOR,HPU-27A,P-2701A,M-2701A,motor,2026-06-08 17:15,commissioning trend,motor current,A,51.59,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-035-PUMP,HPU-27A,P-2701A,M-2701A,pump,2026-06-08 17:30,commissioning trend,pump flow,L/min,40.79,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-035-SYSTEM,HPU-27A,P-2701A,M-2701A,pressure control,2026-06-08 17:30,commissioning trend,system pressure,bar,181.49,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-035-OIL,HPU-27A,P-2701A,M-2701A,temperature,2026-06-08 17:30,commissioning trend,oil temperature,degC,59.27,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-035-PRESSURE,HPU-27A,P-2701A,M-2701A,filter,2026-06-08 17:30,commissioning trend,pressure filter differential pressure,bar,2.46,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-035-MOTOR,HPU-27A,P-2701A,M-2701A,motor,2026-06-08 17:30,commissioning trend,motor current,A,51.62,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-036-PUMP,HPU-27A,P-2701A,M-2701A,pump,2026-06-08 17:45,commissioning trend,pump flow,L/min,40.75,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-036-SYSTEM,HPU-27A,P-2701A,M-2701A,pressure control,2026-06-08 17:45,commissioning trend,system pressure,bar,181.66,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-036-OIL,HPU-27A,P-2701A,M-2701A,temperature,2026-06-08 17:45,commissioning trend,oil temperature,degC,59.33,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-036-PRESSURE,HPU-27A,P-2701A,M-2701A,filter,2026-06-08 17:45,commissioning trend,pressure filter differential pressure,bar,2.46,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-036-MOTOR,HPU-27A,P-2701A,M-2701A,motor,2026-06-08 17:45,commissioning trend,motor current,A,51.65,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-037-PUMP,HPU-27A,P-2701A,M-2701A,pump,2026-06-08 18:00,commissioning trend,pump flow,L/min,40.71,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-037-SYSTEM,HPU-27A,P-2701A,M-2701A,pressure control,2026-06-08 18:00,commissioning trend,system pressure,bar,181.79,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-037-OIL,HPU-27A,P-2701A,M-2701A,temperature,2026-06-08 18:00,commissioning trend,oil temperature,degC,59.39,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-037-PRESSURE,HPU-27A,P-2701A,M-2701A,filter,2026-06-08 18:00,commissioning trend,pressure filter differential pressure,bar,2.46,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-037-MOTOR,HPU-27A,P-2701A,M-2701A,motor,2026-06-08 18:00,commissioning trend,motor current,A,51.68,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-038-PUMP,HPU-27A,P-2701A,M-2701A,pump,2026-06-08 18:15,commissioning trend,pump flow,L/min,40.67,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-038-SYSTEM,HPU-27A,P-2701A,M-2701A,pressure control,2026-06-08 18:15,commissioning trend,system pressure,bar,181.90,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-038-OIL,HPU-27A,P-2701A,M-2701A,temperature,2026-06-08 18:15,commissioning trend,oil temperature,degC,59.46,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-038-PRESSURE,HPU-27A,P-2701A,M-2701A,filter,2026-06-08 18:15,commissioning trend,pressure filter differential pressure,bar,2.47,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-038-MOTOR,HPU-27A,P-2701A,M-2701A,motor,2026-06-08 18:15,commissioning trend,motor current,A,51.71,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-039-PUMP,HPU-27A,P-2701A,M-2701A,pump,2026-06-08 18:30,commissioning trend,pump flow,L/min,40.62,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-039-SYSTEM,HPU-27A,P-2701A,M-2701A,pressure control,2026-06-08 18:30,commissioning trend,system pressure,bar,181.97,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-039-OIL,HPU-27A,P-2701A,M-2701A,temperature,2026-06-08 18:30,commissioning trend,oil temperature,degC,59.54,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-039-PRESSURE,HPU-27A,P-2701A,M-2701A,filter,2026-06-08 18:30,commissioning trend,pressure filter differential pressure,bar,2.47,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-039-MOTOR,HPU-27A,P-2701A,M-2701A,motor,2026-06-08 18:30,commissioning trend,motor current,A,51.74,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-040-PUMP,HPU-27A,P-2701A,M-2701A,pump,2026-06-08 18:45,commissioning trend,pump flow,L/min,40.58,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-040-SYSTEM,HPU-27A,P-2701A,M-2701A,pressure control,2026-06-08 18:45,commissioning trend,system pressure,bar,182.00,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-040-OIL,HPU-27A,P-2701A,M-2701A,temperature,2026-06-08 18:45,commissioning trend,oil temperature,degC,59.63,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-040-PRESSURE,HPU-27A,P-2701A,M-2701A,filter,2026-06-08 18:45,commissioning trend,pressure filter differential pressure,bar,2.48,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-040-MOTOR,HPU-27A,P-2701A,M-2701A,motor,2026-06-08 18:45,commissioning trend,motor current,A,51.77,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-041-PUMP,HPU-27A,P-2701A,M-2701A,pump,2026-06-08 19:00,commissioning trend,pump flow,L/min,40.53,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-041-SYSTEM,HPU-27A,P-2701A,M-2701A,pressure control,2026-06-08 19:00,commissioning trend,system pressure,bar,181.99,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-041-OIL,HPU-27A,P-2701A,M-2701A,temperature,2026-06-08 19:00,commissioning trend,oil temperature,degC,59.72,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-041-PRESSURE,HPU-27A,P-2701A,M-2701A,filter,2026-06-08 19:00,commissioning trend,pressure filter differential pressure,bar,2.48,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-041-MOTOR,HPU-27A,P-2701A,M-2701A,motor,2026-06-08 19:00,commissioning trend,motor current,A,51.80,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-042-PUMP,HPU-27A,P-2701A,M-2701A,pump,2026-06-08 19:15,commissioning trend,pump flow,L/min,40.50,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-042-SYSTEM,HPU-27A,P-2701A,M-2701A,pressure control,2026-06-08 19:15,commissioning trend,system pressure,bar,181.94,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-042-OIL,HPU-27A,P-2701A,M-2701A,temperature,2026-06-08 19:15,commissioning trend,oil temperature,degC,59.82,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-042-PRESSURE,HPU-27A,P-2701A,M-2701A,filter,2026-06-08 19:15,commissioning trend,pressure filter differential pressure,bar,2.48,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-042-MOTOR,HPU-27A,P-2701A,M-2701A,motor,2026-06-08 19:15,commissioning trend,motor current,A,51.83,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-043-PUMP,HPU-27A,P-2701A,M-2701A,pump,2026-06-08 19:30,commissioning trend,pump flow,L/min,40.46,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-043-SYSTEM,HPU-27A,P-2701A,M-2701A,pressure control,2026-06-08 19:30,commissioning trend,system pressure,bar,181.85,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-043-OIL,HPU-27A,P-2701A,M-2701A,temperature,2026-06-08 19:30,commissioning trend,oil temperature,degC,59.93,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-043-PRESSURE,HPU-27A,P-2701A,M-2701A,filter,2026-06-08 19:30,commissioning trend,pressure filter differential pressure,bar,2.49,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-043-MOTOR,HPU-27A,P-2701A,M-2701A,motor,2026-06-08 19:30,commissioning trend,motor current,A,51.86,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-044-PUMP,HPU-27A,P-2701A,M-2701A,pump,2026-06-08 19:45,commissioning trend,pump flow,L/min,40.44,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-044-SYSTEM,HPU-27A,P-2701A,M-2701A,pressure control,2026-06-08 19:45,commissioning trend,system pressure,bar,181.73,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-044-OIL,HPU-27A,P-2701A,M-2701A,temperature,2026-06-08 19:45,commissioning trend,oil temperature,degC,60.05,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-044-PRESSURE,HPU-27A,P-2701A,M-2701A,filter,2026-06-08 19:45,commissioning trend,pressure filter differential pressure,bar,2.49,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-044-MOTOR,HPU-27A,P-2701A,M-2701A,motor,2026-06-08 19:45,commissioning trend,motor current,A,51.89,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-045-PUMP,HPU-27A,P-2701A,M-2701A,pump,2026-06-08 20:00,commissioning trend,pump flow,L/min,40.42,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-045-SYSTEM,HPU-27A,P-2701A,M-2701A,pressure control,2026-06-08 20:00,commissioning trend,system pressure,bar,181.58,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-045-OIL,HPU-27A,P-2701A,M-2701A,temperature,2026-06-08 20:00,commissioning trend,oil temperature,degC,60.17,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-045-PRESSURE,HPU-27A,P-2701A,M-2701A,filter,2026-06-08 20:00,commissioning trend,pressure filter differential pressure,bar,2.50,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-045-MOTOR,HPU-27A,P-2701A,M-2701A,motor,2026-06-08 20:00,commissioning trend,motor current,A,51.92,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-046-PUMP,HPU-27A,P-2701A,M-2701A,pump,2026-06-08 20:15,commissioning trend,pump flow,L/min,40.41,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-046-SYSTEM,HPU-27A,P-2701A,M-2701A,pressure control,2026-06-08 20:15,commissioning trend,system pressure,bar,181.41,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-046-OIL,HPU-27A,P-2701A,M-2701A,temperature,2026-06-08 20:15,commissioning trend,oil temperature,degC,60.29,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-046-PRESSURE,HPU-27A,P-2701A,M-2701A,filter,2026-06-08 20:15,commissioning trend,pressure filter differential pressure,bar,2.50,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-046-MOTOR,HPU-27A,P-2701A,M-2701A,motor,2026-06-08 20:15,commissioning trend,motor current,A,51.95,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-047-PUMP,HPU-27A,P-2701A,M-2701A,pump,2026-06-08 20:30,commissioning trend,pump flow,L/min,40.40,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-047-SYSTEM,HPU-27A,P-2701A,M-2701A,pressure control,2026-06-08 20:30,commissioning trend,system pressure,bar,181.22,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-047-OIL,HPU-27A,P-2701A,M-2701A,temperature,2026-06-08 20:30,commissioning trend,oil temperature,degC,60.43,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-047-PRESSURE,HPU-27A,P-2701A,M-2701A,filter,2026-06-08 20:30,commissioning trend,pressure filter differential pressure,bar,2.50,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-047-MOTOR,HPU-27A,P-2701A,M-2701A,motor,2026-06-08 20:30,commissioning trend,motor current,A,51.98,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-048-PUMP,HPU-27A,P-2701A,M-2701A,pump,2026-06-08 20:45,commissioning trend,pump flow,L/min,40.41,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-048-SYSTEM,HPU-27A,P-2701A,M-2701A,pressure control,2026-06-08 20:45,commissioning trend,system pressure,bar,181.02,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-048-OIL,HPU-27A,P-2701A,M-2701A,temperature,2026-06-08 20:45,commissioning trend,oil temperature,degC,60.56,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-048-PRESSURE,HPU-27A,P-2701A,M-2701A,filter,2026-06-08 20:45,commissioning trend,pressure filter differential pressure,bar,2.51,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-048-MOTOR,HPU-27A,P-2701A,M-2701A,motor,2026-06-08 20:45,commissioning trend,motor current,A,52.01,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-049-PUMP,HPU-27A,P-2701A,M-2701A,pump,2026-06-08 21:00,commissioning trend,pump flow,L/min,40.42,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-049-SYSTEM,HPU-27A,P-2701A,M-2701A,pressure control,2026-06-08 21:00,commissioning trend,system pressure,bar,180.83,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-049-OIL,HPU-27A,P-2701A,M-2701A,temperature,2026-06-08 21:00,commissioning trend,oil temperature,degC,60.70,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-049-PRESSURE,HPU-27A,P-2701A,M-2701A,filter,2026-06-08 21:00,commissioning trend,pressure filter differential pressure,bar,2.51,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-049-MOTOR,HPU-27A,P-2701A,M-2701A,motor,2026-06-08 21:00,commissioning trend,motor current,A,52.04,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-050-PUMP,HPU-27A,P-2701A,M-2701A,pump,2026-06-08 21:15,commissioning trend,pump flow,L/min,40.43,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-050-SYSTEM,HPU-27A,P-2701A,M-2701A,pressure control,2026-06-08 21:15,commissioning trend,system pressure,bar,180.63,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-050-OIL,HPU-27A,P-2701A,M-2701A,temperature,2026-06-08 21:15,commissioning trend,oil temperature,degC,60.84,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-050-PRESSURE,HPU-27A,P-2701A,M-2701A,filter,2026-06-08 21:15,commissioning trend,pressure filter differential pressure,bar,2.52,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-050-MOTOR,HPU-27A,P-2701A,M-2701A,motor,2026-06-08 21:15,commissioning trend,motor current,A,52.07,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-051-PUMP,HPU-27A,P-2701A,M-2701A,pump,2026-06-08 21:30,commissioning trend,pump flow,L/min,40.44,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-051-SYSTEM,HPU-27A,P-2701A,M-2701A,pressure control,2026-06-08 21:30,commissioning trend,system pressure,bar,180.46,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-051-OIL,HPU-27A,P-2701A,M-2701A,temperature,2026-06-08 21:30,commissioning trend,oil temperature,degC,60.98,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-051-PRESSURE,HPU-27A,P-2701A,M-2701A,filter,2026-06-08 21:30,commissioning trend,pressure filter differential pressure,bar,2.52,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-051-MOTOR,HPU-27A,P-2701A,M-2701A,motor,2026-06-08 21:30,commissioning trend,motor current,A,52.10,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-052-PUMP,HPU-27A,P-2701A,M-2701A,pump,2026-06-08 21:45,commissioning trend,pump flow,L/min,40.46,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-052-SYSTEM,HPU-27A,P-2701A,M-2701A,pressure control,2026-06-08 21:45,commissioning trend,system pressure,bar,180.30,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-052-OIL,HPU-27A,P-2701A,M-2701A,temperature,2026-06-08 21:45,commissioning trend,oil temperature,degC,61.13,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-052-PRESSURE,HPU-27A,P-2701A,M-2701A,filter,2026-06-08 21:45,commissioning trend,pressure filter differential pressure,bar,2.52,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-052-MOTOR,HPU-27A,P-2701A,M-2701A,motor,2026-06-08 21:45,commissioning trend,motor current,A,52.13,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-053-PUMP,HPU-27A,P-2701A,M-2701A,pump,2026-06-08 22:00,commissioning trend,pump flow,L/min,40.47,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-053-SYSTEM,HPU-27A,P-2701A,M-2701A,pressure control,2026-06-08 22:00,commissioning trend,system pressure,bar,180.17,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-053-OIL,HPU-27A,P-2701A,M-2701A,temperature,2026-06-08 22:00,commissioning trend,oil temperature,degC,61.27,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-053-PRESSURE,HPU-27A,P-2701A,M-2701A,filter,2026-06-08 22:00,commissioning trend,pressure filter differential pressure,bar,2.53,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-053-MOTOR,HPU-27A,P-2701A,M-2701A,motor,2026-06-08 22:00,commissioning trend,motor current,A,52.16,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-054-PUMP,HPU-27A,P-2701A,M-2701A,pump,2026-06-08 22:15,commissioning trend,pump flow,L/min,40.48,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-054-SYSTEM,HPU-27A,P-2701A,M-2701A,pressure control,2026-06-08 22:15,commissioning trend,system pressure,bar,180.08,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-054-OIL,HPU-27A,P-2701A,M-2701A,temperature,2026-06-08 22:15,commissioning trend,oil temperature,degC,61.41,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-054-PRESSURE,HPU-27A,P-2701A,M-2701A,filter,2026-06-08 22:15,commissioning trend,pressure filter differential pressure,bar,2.53,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-054-MOTOR,HPU-27A,P-2701A,M-2701A,motor,2026-06-08 22:15,commissioning trend,motor current,A,52.19,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-055-PUMP,HPU-27A,P-2701A,M-2701A,pump,2026-06-08 22:30,commissioning trend,pump flow,L/min,40.49,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-055-SYSTEM,HPU-27A,P-2701A,M-2701A,pressure control,2026-06-08 22:30,commissioning trend,system pressure,bar,180.02,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-055-OIL,HPU-27A,P-2701A,M-2701A,temperature,2026-06-08 22:30,commissioning trend,oil temperature,degC,61.55,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-055-PRESSURE,HPU-27A,P-2701A,M-2701A,filter,2026-06-08 22:30,commissioning trend,pressure filter differential pressure,bar,2.54,PTW-27-0608-C,CO-27-0608,15 minute test trend
+CTR-055-MOTOR,HPU-27A,P-2701A,M-2701A,motor,2026-06-08 22:30,commissioning trend,motor current,A,52.22,PTW-27-0608-C,CO-27-0608,15 minute test trend
